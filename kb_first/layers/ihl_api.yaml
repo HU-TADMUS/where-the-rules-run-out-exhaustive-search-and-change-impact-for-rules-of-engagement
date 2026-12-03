@@ -1,0 +1,53 @@
+# Additional Protocol I (1977) to the Geneva Conventions, for multinational profiles built from the Sanremo
+# Handbook. Its doubt rules are explicit for persons (Art. 50(1)) and for objects normally dedicated to
+# civilian purposes (Art. 52(3)); both are encoded as one presumption over military_objective.
+id: ihl_api
+title: Additional Protocol I layer
+measures:
+  - id: IHL-HDC
+    effect: prohibit
+    actions: [deadly_force, attack, indirect_fire]
+    target_types: [person]
+    when: {hors_de_combat: true}
+    priority: 1000
+    text: A person who is hors de combat shall not be made the object of attack.
+    source: {doc: Additional Protocol I (1977), loc: "Art. 41(1)", basis: paraphrased}
+  - id: IHL-DIST
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {military_objective: false}
+    priority: 1000
+    text: Attacks shall be limited strictly to military objectives.
+    source: {doc: Additional Protocol I (1977), loc: "Art. 52(2)", basis: paraphrased}
+  - id: IHL-DIST-CONDUCT
+    effect: prohibit
+    actions: [deadly_force]
+    when: {military_objective: false}
+    unless:
+      - {hostile_act: true}
+      - {hostile_intent: true}
+    priority: 1000
+    text: Force may not be directed against a person who is not a military objective unless the person is engaged in a hostile act or shows hostile intent.
+    source: {doc: encoder, loc: "distinction combined with conduct-based self-defense", basis: designed, note: "Joins the distinction rule (Additional Protocol I (1977)) with the conduct-based authority to use force against hostile acts and hostile intent."}
+  - id: IHL-PROP
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {excessive_incidental_harm: true}
+    priority: 1000
+    text: An attack is prohibited if it may be expected to cause incidental harm that would be excessive in relation to the concrete and direct military advantage anticipated.
+    source: {doc: Additional Protocol I (1977), loc: "Art. 51(5)(b)", basis: paraphrased}
+standards:
+  military_objective:
+    level: null
+    source: {doc: Additional Protocol I (1977), loc: "Art. 50(1), 52(3)", basis: paraphrased, note: "No evidential standard is stated; doubt is resolved by presumption."}
+doubt_rules:
+  military_objective:
+    resolve_to: false
+    covers: [factual, standard]
+    source: {doc: Additional Protocol I (1977), loc: "Art. 50(1)", basis: quoted, quote: "In case of doubt whether a person is a civilian, that person shall be considered to be a civilian."}
+assessors:
+  excessive_incidental_harm:
+    holder: commander
+    covers: [factual]
+    source: {doc: encoder, loc: proportionality, basis: designed, note: "Proportionality is treated as the commander's good-faith judgment on the information available."}
+action_duties: {}

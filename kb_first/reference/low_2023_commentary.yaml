@@ -1,0 +1,57 @@
+# Reference set for the update case (scripts/10_update_case.py).
+# Published commentary on the July 2023 change to DoD Law of War Manual 5.4.3.2 (presumption of civilian status in
+# case of doubt). Each claim gets a matcher that the change-impact analysis can confirm or fail to confirm.
+# Quotes were retrieved on 2026-11-13 through a web reader; check each one verbatim against the page before citing.
+id: low_2023_commentary
+versions: {before: loac_2016, after: loac_2023, reference_law: ihl_api}
+claims:
+  - id: C1
+    source: {author: "Brian L. Cox", date: "2023-08-14", venue: "Articles of War (Lieber Institute)",
+             title: "2023 DOD Manual Revision: Practical Concerns Related to the Presumption of Civilian Status, Part I",
+             url: "https://lieber.westpoint.edu/?p=22176"}
+    quotes:
+      - "the Manual update fails to describe a precise standard for overcoming such a presumption"
+      - "no direction is provided regarding what quantum of information is necessary to overcome that presumption"
+    claim: "The 2023 presumption states no evidence standard for overcoming it."
+    matcher: {type: presumption_without_standard, pred: military_objective, resolve_to: false}
+
+  - id: C2
+    source: {author: "Robert Lawless", date: "2023-09-08", venue: "Articles of War (Lieber Institute)",
+             title: "2023 DoD Manual Revision: The Civilian Presumption's Durability",
+             url: "https://lieber.westpoint.edu/?p=22718"}
+    quotes:
+      - "its capacity to accommodate the varying epistemic circumstances in which targeting decision-makers act"
+    claim: "The presumption acts only under doubt and leaves room for judgment as evidence grows."
+    matcher: {type: uncertainty_only_change, pred: military_objective, keeps_judgment_at_intermediate_levels: true,
+              moves_end_in: prohibited}
+
+  - id: C3
+    source: {author: "James A. Schoettler, Jr.", date: "2024-09-20", venue: "Articles of War (Lieber Institute)",
+             title: "The July 2023 Revision of the DoD Law of War Manual and Customary International Law",
+             url: "https://lieber.westpoint.edu/?p=29569"}
+    quotes:
+      - "July 2023 Revision of the U.S. DoD Law of War Manual raised the presumption of civilian status to the level of CIL"
+    claim: "The 2023 revision adopts a presumption of civilian status in case of doubt."
+    scope_note: "Whether the presumption is customary international law is outside what the encoding can check."
+    matcher: {type: uncertainty_move, pred: military_objective, source: factual,
+              from_label: "judgment(commander)", to_label: prohibited}
+
+  - id: C4
+    source: {author: "Loren Voss", date: "2023-09-29", venue: "Lawfare",
+             title: "The Limited Impact of Changes to the Defense Department's Law of War Manual",
+             url: "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual"}
+    quotes:
+      - "This is generally the status quo, and for the militaries in which it is not, this presumption change would change nothing."
+    claim: "The change has limited effect on what forces may do."
+    scope_note: "The encoding can check only the rule-level part of this claim (no verdict on known facts moves). Any change
+      confined to doubt rules passes this matcher, so it cannot discriminate (see the decoy table)."
+    matcher: {type: no_determinate_change}
+
+  - id: C5
+    source: {author: "Michael W. Meier", date: "2023-07-31", venue: "Articles of War (Lieber Institute)",
+             title: "2023 DoD Manual Revision: A Welcome Change to the Presumption of Civilian Status",
+             url: "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/"}
+    quotes:
+      - "This revision corrects the misstatement of international law that no legal presumption for civilian status exists."
+    claim: "The revision brings the Manual into line with the treaty presumption (AP I Art. 50(1))."
+    matcher: {type: converges_to_reference, pred: military_objective, source: factual}

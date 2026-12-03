@@ -1,0 +1,33 @@
+{
+ "time": "2026-11-14T18:57:55",
+ "argv": [
+  "scripts/09_mutation_benchmark.py",
+  "--llm",
+  "--reviewer-models",
+  "gemma4:26b",
+  "--per-operator",
+  "8",
+  "--workers",
+  "6",
+  "--out",
+  "results_v3/mutation_llm"
+ ],
+ "args": {
+  "backend": "ollama",
+  "ollama_url": null,
+  "profiles": "",
+  "per_operator": 8,
+  "seed": 20261113,
+  "llm": true,
+  "reviewer_models": "gemma4:26b",
+  "workers": 6,
+  "out": "results_v3/mutation_llm"
+ },
+ "kb_sha": "7c520cfb7cf28b3d",
+ "code_sha": "2be3870abe7e4e94",
+ "python": "3.15.2",
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "reviewers": [
+  "gemma4:26b"
+ ]
+}

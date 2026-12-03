@@ -1,0 +1,220 @@
+[
+ {
+  "doc": "Additional Protocol I (1977)",
+  "url": null,
+  "cited_by": [
+   "kb/layers/ihl_api.yaml.measures[IHL-HDC].source",
+   "kb/layers/ihl_api.yaml.measures[IHL-DIST].source",
+   "kb/layers/ihl_api.yaml.measures[IHL-PROP].source",
+   "kb/layers/ihl_api.yaml.standards.military_objective.source",
+   "kb/layers/ihl_api.yaml.doubt_rules.military_objective.source"
+  ],
+  "basis": {
+   "paraphrased": 4,
+   "quoted": 1
+  }
+ },
+ {
+  "doc": "encoder",
+  "url": null,
+  "cited_by": [
+   "kb/layers/ihl_api.yaml.measures[IHL-DIST-CONDUCT].source",
+   "kb/layers/ihl_api.yaml.assessors.excessive_incidental_harm.source",
+   "kb/layers/loac_2016.yaml.measures[LOAC-DIST-CONDUCT].source",
+   "kb/layers/loac_2016.yaml.assessors.excessive_incidental_harm.source",
+   "kb/layers/loac_2023.yaml.measures[LOAC-DIST-CONDUCT].source",
+   "kb/layers/loac_2023.yaml.assessors.excessive_incidental_harm.source",
+   "kb/profiles/sanremo_maritime.yaml.measures[SR-60-WARN].source",
+   "kb/profiles/sanremo_maritime.yaml.measures[SR-23-COMPLY].source",
+   "kb/profiles/sanremo_maritime.yaml.measures[SR-24B-APPROVAL].source",
+   "kb/profiles/sanremo_maritime.yaml.measures[SR-31-PID].source",
+   "kb/profiles/sanremo_maritime.yaml.standards.pid.source",
+   "kb/profiles/sanremo_maritime.yaml.assessors.hostile_intent.source",
+   "kb/profiles/sanremo_maritime.yaml.doubt_rules.pid.source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-11B-LIMIT].source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-12-PROTECT].source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-60-WARN].source",
+   "kb/profiles/sanremo_pso.yaml.assessors.hostile_intent.source",
+   "kb/profiles/us_sroe_baseline.yaml.measures[SUPP-PID].source",
+   "kb/profiles/us_sroe_baseline.yaml.standards.pid.source"
+  ],
+  "basis": {
+   "designed": 19
+  }
+ },
+ {
+  "doc": "DoD Law of War Manual",
+  "url": null,
+  "cited_by": [
+   "kb/layers/loac_2016.yaml.measures[LOAC-HDC].source",
+   "kb/layers/loac_2016.yaml.measures[LOAC-PROP].source",
+   "kb/layers/loac_2023.yaml.measures[LOAC-HDC].source",
+   "kb/layers/loac_2023.yaml.measures[LOAC-PROP].source"
+  ],
+  "basis": {
+   "paraphrased": 4
+  }
+ },
+ {
+  "doc": "DoD Law of War Manual (2016)",
+  "url": "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual",
+  "cited_by": [
+   "kb/layers/loac_2016.yaml.measures[LOAC-DIST].source"
+  ],
+  "basis": {
+   "paraphrased": 1
+  }
+ },
+ {
+  "doc": "DoD Law of War Manual (2016)",
+  "url": "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/",
+  "cited_by": [
+   "kb/layers/loac_2016.yaml.standards.military_objective.source",
+   "kb/layers/loac_2016.yaml.assessors.military_objective.source"
+  ],
+  "basis": {
+   "quoted": 2
+  }
+ },
+ {
+  "doc": "DoD Law of War Manual (2023)",
+  "url": "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/",
+  "cited_by": [
+   "kb/layers/loac_2023.yaml.measures[LOAC-DIST].source",
+   "kb/layers/loac_2023.yaml.standards.military_objective.source",
+   "kb/layers/loac_2023.yaml.doubt_rules.military_objective.source",
+   "kb/layers/loac_2023.yaml.assessors.military_objective.source"
+  ],
+  "basis": {
+   "paraphrased": 2,
+   "quoted": 2
+  }
+ },
+ {
+  "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+  "url": "https://iihl.org/?p=16738",
+  "cited_by": [
+   "kb/profiles/sanremo_maritime.yaml.source.closure",
+   "kb/profiles/sanremo_maritime.yaml.measures[SR-SELF-DEFENCE].source",
+   "kb/profiles/sanremo_maritime.yaml.measures[SR-24B].source",
+   "kb/profiles/sanremo_maritime.yaml.measures[SR-30A].source",
+   "kb/profiles/sanremo_maritime.yaml.standards.hostile_intent.source",
+   "kb/profiles/sanremo_pso.yaml.source.closure",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-SELF-DEFENCE].source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-11B].source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-23A].source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-24A].source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-25J].source",
+   "kb/profiles/sanremo_pso.yaml.measures[SR-40C].source",
+   "kb/profiles/sanremo_pso.yaml.standards.hostile_intent.source"
+  ],
+  "basis": {
+   "quoted": 13
+  }
+ },
+ {
+  "doc": "CJCSI 3121.01B Encl. I para 2.c, as reprinted in the Operational Law Handbook (2020)",
+  "url": "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf",
+  "cited_by": [
+   "kb/profiles/us_sroe_baseline.yaml.source.closure"
+  ],
+  "basis": {
+   "quoted": 1
+  }
+ },
+ {
+  "doc": "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5",
+  "url": "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf",
+  "cited_by": [
+   "kb/profiles/us_sroe_baseline.yaml.measures[SROE-UNIT-SD].source",
+   "kb/profiles/us_sroe_baseline.yaml.measures[SROE-IND-SD].source",
+   "kb/profiles/us_sroe_baseline.yaml.measures[SROE-COLL-SD].source",
+   "kb/profiles/us_sroe_baseline.yaml.standards.hostile_intent.source",
+   "kb/profiles/us_sroe_baseline.yaml.assessors.hostile_intent.source"
+  ],
+  "basis": {
+   "quoted": 4,
+   "paraphrased": 1
+  }
+ },
+ {
+  "doc": "encoder",
+  "url": "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf",
+  "cited_by": [
+   "kb/profiles/us_sroe_baseline.yaml.measures[SROE-DHF].source"
+  ],
+  "basis": {
+   "designed": 1
+  }
+ },
+ {
+  "doc": "Domestic Operational Law Handbook (2011) ch. 11",
+  "url": "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf",
+  "cited_by": [
+   "kb/profiles/us_sruf_installation.yaml.source.closure",
+   "kb/profiles/us_sruf_installation.yaml.standards.hostile_intent.source",
+   "kb/profiles/us_sruf_installation.yaml.assessors.hostile_intent.source",
+   "kb/profiles/us_sruf_installation.yaml.assessors.lesser_means_feasible.source"
+  ],
+  "basis": {
+   "paraphrased": 4
+  }
+ },
+ {
+  "doc": "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L",
+  "url": "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf",
+  "cited_by": [
+   "kb/profiles/us_sruf_installation.yaml.measures[SRUF-SD].source",
+   "kb/profiles/us_sruf_installation.yaml.measures[SRUF-LAST-RESORT].source",
+   "kb/profiles/us_sruf_installation.yaml.measures[SRUF-OTHERS].source",
+   "kb/profiles/us_sruf_installation.yaml.measures[SRUF-VITAL].source",
+   "kb/profiles/us_sruf_installation.yaml.measures[SRUF-SERIOUS].source",
+   "kb/profiles/us_sruf_installation.yaml.measures[SRUF-NO-WARNING-SHOTS].source",
+   "kb/profiles/us_sruf_installation.yaml.measures[SRUF-WARN].source"
+  ],
+  "basis": {
+   "paraphrased": 5,
+   "quoted": 2
+  }
+ },
+ {
+  "doc": "Brian L. Cox, 2023 DOD Manual Revision: Practical Concerns Related to the Presumption of Civilian Status, Part I",
+  "url": "https://lieber.westpoint.edu/?p=22176",
+  "cited_by": [
+   "reference:C1"
+  ],
+  "basis": {}
+ },
+ {
+  "doc": "Robert Lawless, 2023 DoD Manual Revision: The Civilian Presumption's Durability",
+  "url": "https://lieber.westpoint.edu/?p=22718",
+  "cited_by": [
+   "reference:C2"
+  ],
+  "basis": {}
+ },
+ {
+  "doc": "James A. Schoettler, Jr., The July 2023 Revision of the DoD Law of War Manual and Customary International Law",
+  "url": "https://lieber.westpoint.edu/?p=29569",
+  "cited_by": [
+   "reference:C3"
+  ],
+  "basis": {}
+ },
+ {
+  "doc": "Loren Voss, The Limited Impact of Changes to the Defense Department's Law of War Manual",
+  "url": "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual",
+  "cited_by": [
+   "reference:C4"
+  ],
+  "basis": {}
+ },
+ {
+  "doc": "Michael W. Meier, 2023 DoD Manual Revision: A Welcome Change to the Presumption of Civilian Status",
+  "url": "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/",
+  "cited_by": [
+   "reference:C5"
+  ],
+  "basis": {}
+ }
+]

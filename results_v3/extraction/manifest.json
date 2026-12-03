@@ -1,0 +1,28 @@
+{
+ "time": "2026-11-14T18:32:11",
+ "argv": [
+  "scripts/01_extract_kb.py",
+  "--extractors",
+  "mistral-small3.2:24b,gemma4:26b",
+  "--out",
+  "results_v3/extraction"
+ ],
+ "args": {
+  "backend": "ollama",
+  "ollama_url": null,
+  "extractors": "mistral-small3.2:24b,gemma4:26b",
+  "out": "results_v3/extraction"
+ },
+ "kb_sha": "7c520cfb7cf28b3d",
+ "code_sha": "2be3870abe7e4e94",
+ "python": "3.15.2",
+ "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+ "extractors": [
+  "mistral-small3.2:24b",
+  "gemma4:26b"
+ ],
+ "counts": {
+  "quoted": 14,
+  "paraphrased": 12
+ }
+}

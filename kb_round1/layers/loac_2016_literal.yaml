@@ -1,0 +1,51 @@
+# Alternative reading of the 2016 Law of War Manual layer, used only in the update case's family of encodings and
+# as a decoy: the "no legal presumption" sentence alone, without the 2016 bar on attacks based on speculation, so
+# the commander's judgment covers factual doubt as well. This is the reading of the first version of this knowledge
+# base, which a source check showed to be incomplete.
+id: loac_2016_literal
+title: DoD Law of War Manual layer, before July 2023, without the speculation bar (alternative reading)
+measures:
+  - id: LOAC-HDC
+    effect: prohibit
+    actions: [deadly_force, attack, indirect_fire]
+    target_types: [person]
+    when: {hors_de_combat: true}
+    priority: 1000
+    text: Persons placed hors de combat may not be made the object of attack.
+    source: {doc: DoD Law of War Manual, loc: "persons placed hors de combat", basis: paraphrased, note: "The prohibition covers persons recognized, or who should be recognized in the circumstances, as hors de combat; that judgment is the decision-maker's (assessor below). Check the Manual's own wording."}
+  - id: LOAC-DIST
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {military_objective: false}
+    priority: 1000
+    text: Only military objectives may be made the object of attack.
+    source: {doc: DoD Law of War Manual, loc: "5.4.3; distinction", url: "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual", basis: paraphrased}
+  - id: LOAC-PROP
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {excessive_incidental_harm: true}
+    priority: 1000
+    text: An attack is prohibited if the expected incidental harm would be excessive in relation to the concrete and direct military advantage anticipated.
+    source: {doc: DoD Law of War Manual, loc: proportionality in conducting attacks, basis: paraphrased}
+standards:
+  military_objective:
+    level: null
+    indicators: true
+    source: {doc: "DoD Law of War Manual (2016), as quoted by Voss (2023)", loc: "5.4.3", url: "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual", basis: quoted, quote: "a commander must, on the basis of available information, determine in good faith that a target is a military objective"}
+doubt_rules: {}
+assessors:
+  military_objective:
+    holder: commander
+    covers: [factual, standard]
+    source: {doc: "DoD Law of War Manual (2016), as quoted by Meier (2023)", loc: "5.4.3.2", url: "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/", basis: quoted, quote: "Under customary international law, no legal presumption of civilian status exists for persons or objects, nor is there any rule inhibiting commanders or other military personnel from acting based on the information available to him or her in doubtful cases."}
+  hors_de_combat:
+    holder: commander
+    covers: [factual]
+    source: {doc: encoder, loc: "persons placed hors de combat", basis: designed, note: "Whether a person should be recognized as hors de combat in the circumstances is judged by the decision-maker on the information available."}
+  excessive_incidental_harm:
+    holder: commander
+    covers: [factual]
+    source: {doc: encoder, loc: proportionality, basis: designed, note: "Proportionality is treated as the commander's good-faith judgment on the information available."}
+action_duties:
+  attack: [verify_military_objective]
+  indirect_fire: [verify_military_objective]

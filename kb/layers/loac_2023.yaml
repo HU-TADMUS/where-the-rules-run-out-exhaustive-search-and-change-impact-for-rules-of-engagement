@@ -1,0 +1,56 @@
+# US Department of Defense Law of War Manual after the July 2023 revision of section 5.4.3.2 and the new section
+# 5.5.3. Same prohibitions as loac_2016. Manual text is taken from commentary that quotes it; check against the
+# official text.
+id: loac_2023
+title: DoD Law of War Manual layer, after the July 2023 revision
+measures:
+  - id: LOAC-HDC
+    effect: prohibit
+    actions: [deadly_force, attack, indirect_fire]
+    target_types: [person]
+    when: {hors_de_combat: true}
+    priority: 1000
+    text: Persons placed hors de combat may not be made the object of attack.
+    source: {doc: DoD Law of War Manual, loc: "persons placed hors de combat", basis: paraphrased, note: "The prohibition covers persons recognized, or who should be recognized in the circumstances, as hors de combat; that judgment is the decision-maker's (assessor below). Check the Manual's own wording."}
+  - id: LOAC-DIST
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {military_objective: false}
+    priority: 1000
+    text: Only military objectives may be made the object of attack.
+    source: {doc: DoD Law of War Manual, loc: "5.4.3; distinction", url: "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual", basis: paraphrased}
+  - id: LOAC-PROP
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {excessive_incidental_harm: true}
+    priority: 1000
+    text: An attack is prohibited if the expected incidental harm would be excessive in relation to the concrete and direct military advantage anticipated.
+    source: {doc: DoD Law of War Manual, loc: proportionality in conducting attacks, basis: paraphrased}
+standards:
+  military_objective:
+    level: null
+    indicators: true
+    source: {doc: "DoD Law of War Manual (2023), as quoted by Voss (2023)", loc: "5.4.3.2", url: "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual", basis: quoted, quote: "must have an honest and genuine belief that a person or object to be attacked is a military objective", note: "A qualitative standard with a stated negative indicator (as quoted by Meier, the mere fact that a person is a military-aged male with no additional information would be speculative and insufficient; check which versions contain it). The drafters decline a fixed threshold of evidence."}
+doubt_rules:
+  military_objective:
+    resolve_to: false
+    covers: [factual]
+    source: {doc: "DoD Law of War Manual (2023), as quoted by Meier (2023)", loc: "5.4.3.2", url: "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/", basis: quoted, quote: "Under the principle of distinction, commanders and other decision-makers must presume that persons or objects are protected from being made the object of attack unless the information available at the time indicates that the persons or objects are military objectives."}
+assessors:
+  military_objective:
+    holder: commander
+    covers: [standard]
+    source: {doc: "DoD Law of War Manual (2023), as quoted by Meier (2023)", loc: "5.4.3.2", url: "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/", basis: quoted, quote: "This presumption is the starting point for the commander or other decision-maker's good faith exercise of military judgment based on information available at the time"}
+  hors_de_combat:
+    holder: person_on_scene
+    covers: [factual]
+    source: {doc: "Additional Protocol I (1977); DoD Law of War Manual", loc: "AP I Art. 41(1)-(2)", basis: paraphrased, note: "An objective standard: whether the person should, in the circumstances, be recognized as hors de combat (for example by a clearly expressed intention to surrender), assessed by whoever uses force or orders the attack."}
+  excessive_incidental_harm:
+    holder: commander
+    covers: [factual]
+    source: {doc: encoder, loc: proportionality, basis: designed, note: "Proportionality is treated as the commander's good-faith judgment on the information available."}
+# New section 5.5.3, Feasible Precautions to Verify Whether Objects of Attack Are Military Objectives; the duty itself
+# predates the revision.
+action_duties:
+  attack: [verify_military_objective]
+  indirect_fire: [verify_military_objective]

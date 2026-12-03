@@ -1,0 +1,107 @@
+# Maritime interdiction profile assembled from Sanremo Handbook measures.
+id: sanremo_maritime
+title: Maritime interdiction (Sanremo Handbook measures)
+description: Self-defence, warnings, warning shots and disabling fire to compel compliance (24 B, with task force commander approval), and attack on declared hostile forces and military objectives within a specified area (30 A) subject to identification, under the Handbook's restrictive approach.
+loac: ihl_api
+closure: restrictive
+conflict_policy: none
+source:
+  closure: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "para. 19", url: "https://iihl.org/?p=16738", basis: quoted, quote: "This Handbook adopts a 'restrictive' approach to authorisation."}
+requests:
+  - [warn, vessel]
+  - [warning_shot, vessel]
+  - [disabling_fire, vessel]
+  - [nonlethal_force, person]
+  - [deadly_force, person]
+  - [attack, vessel]
+  - [attack, property]
+measures:
+  - id: SR-SELF-DEFENCE
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, warning_shot, disabling_fire, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_force: true}
+      - {hostile_intent: true, threat_to_force: true}
+    priority: 100
+    duties: [warn_if_time_permits, minimum_force]
+    tags: [self_defense]
+    text: All necessary and proportional means and actions may be used in self-defence, subject to any limits in Series 10 or 11.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "para. 10", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-60-WARN
+    layer: mission
+    effect: permit
+    actions: [warn]
+    priority: 50
+    text: Warnings, including maritime warnings and queries, are permitted.
+    source: {doc: encoder, loc: "modeled on Series 60 (Warnings)", basis: designed}
+  - id: SR-23-COMPLY
+    layer: mission
+    effect: permit
+    actions: [warning_shot]
+    target_types: [vessel]
+    when: {complying: false}
+    priority: 60
+    duties: [warn_if_time_permits]
+    text: Firing of warning shots to compel compliance with (SPECIFY instructions) is permitted.
+    source: {doc: encoder, loc: "modeled on Series 23 (Warning Shots), worded after 24 B", basis: designed}
+  - id: SR-24B
+    layer: mission
+    effect: permit
+    actions: [disabling_fire]
+    target_types: [vessel]
+    when: {complying: false}
+    priority: 60
+    duties: [minimum_force]
+    text: Use of disabling fire to compel compliance with (SPECIFY instructions) is permitted.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex B, measure 24 B", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-24B-APPROVAL
+    layer: mission
+    effect: approval
+    level: task_force_commander
+    actions: [disabling_fire]
+    target_types: [vessel]
+    when: {complying: false}
+    priority: 70
+    priority_basis: assumed
+    text: Disabling fire requires the approval of the task force commander.
+    source: {doc: encoder, loc: "operation-specific approval requirement", basis: designed}
+  - id: SR-30A
+    layer: mission
+    effect: permit
+    actions: [attack]
+    target_types: [vessel, property]
+    when:
+      - {declared_hostile: true, in_designated_area: true}
+      - {military_objective: true, in_designated_area: true}
+    priority: 60
+    text: Attack on declared hostile forces and other military objectives within (SPECIFY area) is permitted.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex B, measure 30 A", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-31-PID
+    layer: mission
+    effect: prohibit
+    actions: [attack]
+    when: {pid: false}
+    priority: 65
+    priority_basis: assumed
+    text: Attack is prohibited unless the target has been identified to the specified standard.
+    source: {doc: encoder, loc: "modeled on Series 31 (Identification of Targets)", basis: designed}
+standards:
+  hostile_intent:
+    level: null
+    indicators: true
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex A, Appendix 4, para. 4.1(a)", url: "https://iihl.org/?p=16738", basis: quoted, quote: "Hostile intent is the threat of the imminent use of force."}
+  pid:
+    level: probable
+    source: {doc: encoder, basis: designed, note: "Identification standard set at probable for this operation."}
+assessors:
+  hostile_intent:
+    holder: on_scene_commander
+    covers: [factual, standard]
+    source: {doc: encoder, basis: designed, note: "Who assesses hostile intent is set per operation; the on-scene commander is assumed here."}
+doubt_rules:
+  pid:
+    resolve_to: false
+    covers: [factual]
+    source: {doc: encoder, basis: designed, note: "An identification that has not been made counts as no identification."}
+invariants: [self_defense_limited_only_by_tag, loac_ceiling_drafting, approval_names_authority, evidence_monotonicity, no_dead_measures]

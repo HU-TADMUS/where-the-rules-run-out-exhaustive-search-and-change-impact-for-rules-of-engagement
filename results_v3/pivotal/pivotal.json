@@ -1,0 +1,126 @@
+{
+ "sanremo_maritime": {
+  "situations": 520,
+  "resolution": {
+   "entailed": 237,
+   "does_not_matter": 415,
+   "open": 24,
+   "doubt_rule": 24,
+   "holder": 57
+  },
+  "open_by_fact": {
+   "hostile_act": 12,
+   "complying": 8,
+   "in_designated_area": 4
+  },
+  "holder_by_fact": {
+   "threat_to_force": 33,
+   "hostile_intent": 20,
+   "excessive_incidental_harm": 4
+  },
+  "doubt_by_fact": {
+   "hostile_intent": 20,
+   "pid": 4
+  },
+  "entailed": 237,
+  "graded_evidence_overridden": 39,
+  "observability": {
+   "complying": "observable",
+   "hostile_act": "observable",
+   "in_designated_area": "observable"
+  }
+ },
+ "sanremo_pso": {
+  "situations": 1014,
+  "resolution": {
+   "entailed": 388,
+   "does_not_matter": 872,
+   "open": 39,
+   "doubt_rule": 33,
+   "holder": 70
+  },
+  "open_by_fact": {
+   "hostile_act": 33,
+   "serious_offense": 6
+  },
+  "holder_by_fact": {
+   "hostile_intent": 33,
+   "threat_to_force": 27,
+   "individual_threatened": 3,
+   "threat_to_others": 3,
+   "threat_to_property": 3,
+   "hors_de_combat": 1
+  },
+  "doubt_by_fact": {
+   "hostile_intent": 33
+  },
+  "entailed": 388,
+  "graded_evidence_overridden": 33,
+  "observability": {
+   "serious_offense": "observable",
+   "hostile_act": "observable"
+  }
+ },
+ "us_sroe_baseline": {
+  "situations": 1897,
+  "resolution": {
+   "does_not_matter": 1536,
+   "entailed": 650,
+   "open": 82,
+   "doubt_rule": 118,
+   "holder": 161
+  },
+  "open_by_fact": {
+   "hostile_act": 82
+  },
+  "holder_by_fact": {
+   "hostile_intent": 82,
+   "threat_to_force": 60,
+   "threat_to_others": 15,
+   "excessive_incidental_harm": 3,
+   "hors_de_combat": 1
+  },
+  "doubt_by_fact": {
+   "hostile_intent": 82,
+   "collective_sd_authorized": 30,
+   "pid": 3,
+   "declared_hostile": 3
+  },
+  "entailed": 650,
+  "graded_evidence_overridden": 62,
+  "observability": {
+   "hostile_act": "observable"
+  }
+ },
+ "us_sruf_installation": {
+  "situations": 1151,
+  "resolution": {
+   "entailed": 144,
+   "does_not_matter": 1006,
+   "open": 25,
+   "doubt_rule": 12,
+   "holder": 108
+  },
+  "open_by_fact": {
+   "hostile_act": 12,
+   "serious_offense": 9,
+   "vital_asset_threatened": 4
+  },
+  "holder_by_fact": {
+   "lesser_means_feasible": 84,
+   "hostile_intent": 12,
+   "threat_to_force": 6,
+   "threat_to_others": 6
+  },
+  "doubt_by_fact": {
+   "hostile_intent": 12
+  },
+  "entailed": 144,
+  "graded_evidence_overridden": 12,
+  "observability": {
+   "serious_offense": "observable",
+   "hostile_act": "observable",
+   "vital_asset_threatened": "observable"
+  }
+ }
+}

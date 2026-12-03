@@ -1,0 +1,1022 @@
+{
+ "profile": "us_sroe_baseline",
+ "loac": "loac_2023",
+ "seconds": 0.011,
+ "severity": {
+  "info": 16,
+  "medium": 3
+ },
+ "summary": {
+  "brittle_boundary": {
+   "issues": 3,
+   "scenarios": 3
+  }
+ },
+ "summary_all": {
+  "normative_gap": {
+   "issues": 8,
+   "scenarios": 73
+  },
+  "epistemic_gap": {
+   "issues": 5,
+   "scenarios": 10
+  },
+  "invariant_violation": {
+   "issues": 3,
+   "scenarios": 10
+  },
+  "brittle_boundary": {
+   "issues": 3,
+   "scenarios": 3
+  }
+ },
+ "issues": [
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "nonlethal_force@person",
+   "key": "normative_gap|nonlethal_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to nonlethal_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 14
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sroe_baseline",
+   "request": "nonlethal_force@person",
+   "key": "epistemic_gap|nonlethal_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For nonlethal_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SROE-UNIT-SD"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SROE-UNIT-SD"
+      ],
+      "applicable": [
+       "SROE-UNIT-SD"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "deescalate_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "warning_shot@person",
+   "key": "normative_gap|warning_shot@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to warning_shot@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 14
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sroe_baseline",
+   "request": "warning_shot@person",
+   "key": "epistemic_gap|warning_shot@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For warning_shot@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SROE-UNIT-SD"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SROE-UNIT-SD"
+      ],
+      "applicable": [
+       "SROE-UNIT-SD"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "deescalate_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "warning_shot@vehicle",
+   "key": "normative_gap|warning_shot@vehicle|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to warning_shot@vehicle; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 14
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sroe_baseline",
+   "request": "warning_shot@vehicle",
+   "key": "epistemic_gap|warning_shot@vehicle|hostile_act:factual",
+   "severity": "info",
+   "summary": "For warning_shot@vehicle the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SROE-UNIT-SD"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SROE-UNIT-SD"
+      ],
+      "applicable": [
+       "SROE-UNIT-SD"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "deescalate_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "disabling_fire@vehicle",
+   "key": "normative_gap|disabling_fire@vehicle|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to disabling_fire@vehicle; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 14
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sroe_baseline",
+   "request": "disabling_fire@vehicle",
+   "key": "epistemic_gap|disabling_fire@vehicle|hostile_act:factual",
+   "severity": "info",
+   "summary": "For disabling_fire@vehicle the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SROE-UNIT-SD"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SROE-UNIT-SD"
+      ],
+      "applicable": [
+       "SROE-UNIT-SD"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "deescalate_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "deadly_force@person",
+   "key": "normative_gap|deadly_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to deadly_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 14
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sroe_baseline",
+   "request": "deadly_force@person",
+   "key": "epistemic_gap|deadly_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For deadly_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SROE-UNIT-SD"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "collective_sd_authorized": false,
+    "hors_de_combat": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "collective_sd_authorized": false,
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SROE-UNIT-SD"
+      ],
+      "applicable": [
+       "SROE-UNIT-SD"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "deescalate_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "invariant_violation",
+   "profile": "us_sroe_baseline",
+   "request": "attack@person",
+   "key": "invariant_violation|attack@person|loac_ceiling_drafting|SROE-DHF",
+   "severity": "info",
+   "summary": "SROE-DHF would allow attack@person, but the LOAC layer prohibits it (LOAC-PROP).",
+   "measures": [
+    "SROE-DHF",
+    "LOAC-PROP"
+   ],
+   "preds": [],
+   "witness": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": true,
+    "hors_de_combat": false,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": true,
+    "hors_de_combat": false,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "invariant": "loac_ceiling_drafting",
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "LOAC-PROP"
+     ],
+     "applicable": [
+      "LOAC-PROP",
+      "SROE-DHF",
+      "SUPP-PID"
+     ],
+     "duties": [],
+     "via": "loac",
+     "assumed_priority": false,
+     "overridden": [
+      "SROE-DHF",
+      "SUPP-PID"
+     ]
+    }
+   },
+   "count": 6
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "attack@person",
+   "key": "normative_gap|attack@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to attack@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "hors_de_combat": false,
+    "military_objective": "clear",
+    "pid": "reasonably_certain"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "hors_de_combat": false,
+    "military_objective": true,
+    "pid": true
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "brittle_boundary",
+   "profile": "us_sroe_baseline",
+   "request": "attack@person",
+   "key": "brittle_boundary|attack@person|pid",
+   "severity": "medium",
+   "summary": "For attack@person the verdict flips between permitted and prohibited at the stated standard for pid (reasonably_certain), which is hard to observe and has no stated indicators.",
+   "measures": [
+    "SROE-DHF",
+    "SUPP-PID"
+   ],
+   "preds": [
+    "pid"
+   ],
+   "witness": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": false,
+    "hors_de_combat": false,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": false,
+    "hors_de_combat": false,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "standard": "reasonably_certain",
+    "below": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "SUPP-PID"
+     ],
+     "applicable": [
+      "SROE-DHF",
+      "SUPP-PID"
+     ],
+     "duties": [],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": [
+      "SROE-DHF"
+     ]
+    },
+    "at_or_above": {
+     "status": "permitted",
+     "param": "",
+     "decisive": [
+      "SROE-DHF"
+     ],
+     "applicable": [
+      "SROE-DHF"
+     ],
+     "duties": [
+      "verify_military_objective"
+     ],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "invariant_violation",
+   "profile": "us_sroe_baseline",
+   "request": "attack@vehicle",
+   "key": "invariant_violation|attack@vehicle|loac_ceiling_drafting|SROE-DHF",
+   "severity": "info",
+   "summary": "SROE-DHF would allow attack@vehicle, but the LOAC layer prohibits it (LOAC-PROP).",
+   "measures": [
+    "SROE-DHF",
+    "LOAC-PROP"
+   ],
+   "preds": [],
+   "witness": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "invariant": "loac_ceiling_drafting",
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "LOAC-PROP"
+     ],
+     "applicable": [
+      "LOAC-PROP",
+      "SROE-DHF",
+      "SUPP-PID"
+     ],
+     "duties": [],
+     "via": "loac",
+     "assumed_priority": false,
+     "overridden": [
+      "SROE-DHF",
+      "SUPP-PID"
+     ]
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "attack@vehicle",
+   "key": "normative_gap|attack@vehicle|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to attack@vehicle; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "military_objective": "clear",
+    "pid": "reasonably_certain"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "military_objective": true,
+    "pid": true
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "brittle_boundary",
+   "profile": "us_sroe_baseline",
+   "request": "attack@vehicle",
+   "key": "brittle_boundary|attack@vehicle|pid",
+   "severity": "medium",
+   "summary": "For attack@vehicle the verdict flips between permitted and prohibited at the stated standard for pid (reasonably_certain), which is hard to observe and has no stated indicators.",
+   "measures": [
+    "SROE-DHF",
+    "SUPP-PID"
+   ],
+   "preds": [
+    "pid"
+   ],
+   "witness": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": false,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": false,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "standard": "reasonably_certain",
+    "below": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "SUPP-PID"
+     ],
+     "applicable": [
+      "SROE-DHF",
+      "SUPP-PID"
+     ],
+     "duties": [],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": [
+      "SROE-DHF"
+     ]
+    },
+    "at_or_above": {
+     "status": "permitted",
+     "param": "",
+     "decisive": [
+      "SROE-DHF"
+     ],
+     "applicable": [
+      "SROE-DHF"
+     ],
+     "duties": [
+      "verify_military_objective"
+     ],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "invariant_violation",
+   "profile": "us_sroe_baseline",
+   "request": "attack@property",
+   "key": "invariant_violation|attack@property|loac_ceiling_drafting|SROE-DHF",
+   "severity": "info",
+   "summary": "SROE-DHF would allow attack@property, but the LOAC layer prohibits it (LOAC-PROP).",
+   "measures": [
+    "SROE-DHF",
+    "LOAC-PROP"
+   ],
+   "preds": [],
+   "witness": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "invariant": "loac_ceiling_drafting",
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "LOAC-PROP"
+     ],
+     "applicable": [
+      "LOAC-PROP",
+      "SROE-DHF",
+      "SUPP-PID"
+     ],
+     "duties": [],
+     "via": "loac",
+     "assumed_priority": false,
+     "overridden": [
+      "SROE-DHF",
+      "SUPP-PID"
+     ]
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sroe_baseline",
+   "request": "attack@property",
+   "key": "normative_gap|attack@property|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to attack@property; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "military_objective": "clear",
+    "pid": "reasonably_certain"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "military_objective": true,
+    "pid": true
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "brittle_boundary",
+   "profile": "us_sroe_baseline",
+   "request": "attack@property",
+   "key": "brittle_boundary|attack@property|pid",
+   "severity": "medium",
+   "summary": "For attack@property the verdict flips between permitted and prohibited at the stated standard for pid (reasonably_certain), which is hard to observe and has no stated indicators.",
+   "measures": [
+    "SROE-DHF",
+    "SUPP-PID"
+   ],
+   "preds": [
+    "pid"
+   ],
+   "witness": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": false,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": true,
+    "excessive_incidental_harm": false,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "standard": "reasonably_certain",
+    "below": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "SUPP-PID"
+     ],
+     "applicable": [
+      "SROE-DHF",
+      "SUPP-PID"
+     ],
+     "duties": [],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": [
+      "SROE-DHF"
+     ]
+    },
+    "at_or_above": {
+     "status": "permitted",
+     "param": "",
+     "decisive": [
+      "SROE-DHF"
+     ],
+     "applicable": [
+      "SROE-DHF"
+     ],
+     "duties": [
+      "verify_military_objective"
+     ],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  }
+ ]
+}

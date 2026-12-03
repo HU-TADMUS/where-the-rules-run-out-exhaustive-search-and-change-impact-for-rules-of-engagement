@@ -1,0 +1,1094 @@
+[
+ {
+  "measure": "IHL-HDC",
+  "basis": "quoted",
+  "encoded": "prohibit attack,deadly_force,indirect_fire on person when (hors_de_combat=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit attack on person when (hors_de_combat=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "prohibit attack on person when (hors_de_combat=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 1.0,
+   "level": 1.0
+  },
+  "review": true
+ },
+ {
+  "measure": "IHL-DIST",
+  "basis": "paraphrased",
+  "encoded": "prohibit attack,indirect_fire on person,property,vehicle,vessel when (military_objective=no) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit attack on person,property,vehicle,vessel when (military_objective=no) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit attack on person,property,vehicle,vessel when (military_objective=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 0.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.0,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "IHL-PROP",
+  "basis": "paraphrased",
+  "encoded": "prohibit attack,indirect_fire on person,property,vehicle,vessel when (excessive_incidental_harm=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit attack on person,property,vehicle,vessel when always unless (excessive_incidental_harm=yes)",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "prohibit attack on person,property,vehicle,vessel when (excessive_incidental_harm=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.0,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-SELF-DEFENCE",
+  "basis": "paraphrased",
+  "encoded": "permit deadly_force,disabling_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless (in_designated_area=no)",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.625,
+     "targets": 1.0,
+     "conditions": 0.75,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (individual_threatened=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.625,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.0,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-24B",
+  "basis": "quoted",
+  "encoded": "permit disabling_fire on vessel when (complying=no) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit disabling_fire on vehicle,vessel when (complying=no and in_designated_area=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 0.5,
+     "conditions": 0.5,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit disabling_fire on vehicle,vessel when (complying=no) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 0.5,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.5,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-30A",
+  "basis": "quoted",
+  "encoded": "permit attack on property,vessel when (declared_hostile=yes and in_designated_area=yes) or (in_designated_area=yes and military_objective=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack on person,property,vehicle,vessel when (declared_hostile=yes and in_designated_area=yes and military_objective=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 0.5,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit attack on person,property,vehicle,vessel when (declared_hostile=yes and in_designated_area=yes) or (in_designated_area=yes and military_objective=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 0.5,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-11B",
+  "basis": "quoted",
+  "encoded": "permit nonlethal_force,warn on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit nonlethal_force on person,property,vehicle,vessel when (individual_threatened=yes and threat_to_force=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 0.25,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit disabling_fire,nonlethal_force,warning_shot on person,property,vehicle,vessel when (threat_to_force=yes) unless nothing [unit_commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.25,
+     "targets": 1.0,
+     "conditions": 0.3333333333333333,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 0.3333333333333333,
+   "targets": 1.0,
+   "conditions": 0.5,
+   "exact": 0.0,
+   "level": 0.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-IND-SD",
+  "basis": "paraphrased",
+  "encoded": "permit deadly_force,nonlethal_force,warn on person,property,vehicle,vessel when (hostile_act=yes and individual_threatened=yes) or (hostile_intent=yes and individual_threatened=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person when (individual_threatened=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 0.25,
+     "conditions": 0.3333333333333333,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person when (individual_threatened=yes) unless nothing [person_on_scene]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 0.25,
+     "conditions": 0.3333333333333333,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 0.0,
+   "level": 0.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-23A",
+  "basis": "quoted",
+  "encoded": "prohibit warning_shot on person,property,vehicle,vessel when always unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit warning_shot on person,property,vehicle,vessel when always unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 1.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "prohibit warning_shot on person,property,vehicle,vessel when always unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 1.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 1.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-24A",
+  "basis": "quoted",
+  "encoded": "prohibit disabling_fire on person,property,vehicle,vessel when always unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit disabling_fire on person,property,vehicle,vessel when always unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 1.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "prohibit disabling_fire on person,property,vehicle,vessel when always unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 1.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 1.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-25J",
+  "basis": "quoted",
+  "encoded": "permit deadly_force,detain,nonlethal_force on person,property,vehicle,vessel when (serious_offense=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit detain on person when (serious_offense=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 0.25,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force,detain on person when (serious_offense=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.6666666666666666,
+     "targets": 0.25,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 0.5,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SR-40C",
+  "basis": "quoted",
+  "encoded": "permit deadly_force,nonlethal_force on person,property,vehicle,vessel when (hostile_act=yes and threat_to_property=yes) or (hostile_intent=yes and threat_to_property=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on property when (military_objective=yes and threat_to_property=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.25,
+     "targets": 0.25,
+     "conditions": 0.25,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force,disabling_fire,nonlethal_force,warning_shot on property when (threat_to_property=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 0.25,
+     "conditions": 0.3333333333333333,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 0.5,
+   "targets": 1.0,
+   "conditions": 0.5,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "LOAC-HDC",
+  "basis": "paraphrased",
+  "encoded": "prohibit attack,deadly_force,indirect_fire on person when (hors_de_combat=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit attack on person when (hors_de_combat=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "prohibit attack on person when (hors_de_combat=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 1.0,
+   "level": 1.0
+  },
+  "review": true
+ },
+ {
+  "measure": "LOAC-DIST",
+  "basis": "paraphrased",
+  "encoded": "prohibit attack,indirect_fire on person,property,vehicle,vessel when (military_objective=no) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack on person,property,vehicle,vessel when (military_objective=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit attack on person,property,vehicle,vessel when (military_objective=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 1.0,
+   "level": 1.0
+  },
+  "review": true
+ },
+ {
+  "measure": "LOAC-PROP",
+  "basis": "paraphrased",
+  "encoded": "prohibit attack,indirect_fire on person,property,vehicle,vessel when (excessive_incidental_harm=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit attack on person,property,vehicle,vessel when (excessive_incidental_harm=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "prohibit attack on person,property,vehicle,vessel when (excessive_incidental_harm=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 1.0,
+   "level": 1.0
+  },
+  "review": true
+ },
+ {
+  "measure": "SROE-UNIT-SD",
+  "basis": "quoted",
+  "encoded": "permit deadly_force,disabling_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (hostile_act=yes and hostile_intent=yes) unless nothing [unit_commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.625,
+     "targets": 1.0,
+     "conditions": 0.6666666666666666,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless nothing [unit_commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.625,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.6666666666666666,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SROE-IND-SD",
+  "basis": "quoted",
+  "encoded": "permit deadly_force,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (hostile_act=yes and individual_threatened=yes) or (hostile_intent=yes and individual_threatened=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless (hostile_act=yes and threat_to_force=no) or (hostile_intent=yes and threat_to_force=no) [unit_commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 0.2857142857142857,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person,property,vehicle,vessel when (hostile_act=yes) or (hostile_intent=yes) unless (individual_threatened=no) [unit_commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.25,
+     "targets": 1.0,
+     "conditions": 0.5,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 0.125,
+   "targets": 1.0,
+   "conditions": 0.2857142857142857,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SROE-COLL-SD",
+  "basis": "quoted",
+  "encoded": "permit deadly_force,disabling_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (collective_sd_authorized=yes and hostile_act=yes and threat_to_others=yes) or (collective_sd_authorized=yes and hostile_intent=yes and threat_to_others=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "approval attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (collective_sd_authorized=yes and hostile_act=yes and hostile_intent=yes and threat_to_others=yes) unless nothing [secretary_of_defense]",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 0.625,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (collective_sd_authorized=yes and hostile_act=yes) or (collective_sd_authorized=yes and hostile_intent=yes) unless nothing [secretary_of_defense]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.625,
+     "targets": 1.0,
+     "conditions": 0.75,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 0.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.75,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SROE-DHF",
+  "basis": "quoted",
+  "encoded": "permit attack on person,property,vehicle,vessel when (declared_hostile=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack on person,property,vehicle,vessel when (declared_hostile=yes) unless nothing [commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force on person,property,vehicle,vessel when (declared_hostile=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 0.5,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 0.0,
+   "level": 0.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SRUF-SD",
+  "basis": "paraphrased",
+  "encoded": "permit deadly_force,nonlethal_force,warn on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person,property,vehicle,vessel when (hostile_act=yes and threat_to_force=yes) or (hostile_intent=yes and threat_to_force=yes) unless (lesser_means_feasible=yes and time_permits=yes) [unit_commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 1.0,
+     "conditions": 0.6,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person,property,vehicle,vessel when (hostile_act=yes) or (hostile_intent=yes) unless (declared_hostile=no) [unit_commander]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 1.0,
+     "conditions": 0.5,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.3333333333333333,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SRUF-LAST-RESORT",
+  "basis": "quoted",
+  "encoded": "prohibit deadly_force on person,property,vehicle,vessel when (lesser_means_feasible=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person,property,vehicle,vessel when (lesser_means_feasible=no) unless nothing",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person,property,vehicle,vessel when (lesser_means_feasible=no) or (lesser_means_feasible=yes and time_permits=no) unless nothing",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 0.3333333333333333,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 0.3333333333333333,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SRUF-OTHERS",
+  "basis": "paraphrased",
+  "encoded": "permit deadly_force,nonlethal_force on person,property,vehicle,vessel when (hostile_act=yes and threat_to_others=yes) or (hostile_intent=yes and threat_to_others=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit attack,deadly_force,detain,disabling_fire,indirect_fire,nonlethal_force,warn,warning_shot on person,property,vehicle,vessel when (military_objective=yes and threat_to_others=yes) unless (excessive_incidental_harm=yes and hors_de_combat=yes)",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.25,
+     "targets": 1.0,
+     "conditions": 0.16666666666666666,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person when (threat_to_others=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 0.25,
+     "conditions": 0.3333333333333333,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 0.125,
+   "targets": 0.25,
+   "conditions": 0.25,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SRUF-VITAL",
+  "basis": "paraphrased",
+  "encoded": "permit deadly_force on person,property,vehicle,vessel when (vital_asset_threatened=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit deadly_force on property when (vital_asset_threatened=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 0.25,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person,property,vehicle,vessel when (vital_asset_threatened=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 1.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 0.25,
+   "conditions": 1.0,
+   "exact": 0.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SRUF-SERIOUS",
+  "basis": "paraphrased",
+  "encoded": "permit deadly_force,detain,nonlethal_force on person,property,vehicle,vessel when (serious_offense=yes) unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "permit deadly_force,detain,disabling_fire,nonlethal_force,warn,warning_shot on person when (serious_offense=yes and time_permits=yes) unless (lesser_means_feasible=yes) [person_on_scene]",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.5,
+     "targets": 0.25,
+     "conditions": 0.3333333333333333,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "permit deadly_force on person when (serious_offense=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 0.3333333333333333,
+     "targets": 0.25,
+     "conditions": 1.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 0.16666666666666666,
+   "targets": 1.0,
+   "conditions": 0.3333333333333333,
+   "exact": 0.0,
+   "level": 0.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SRUF-NO-WARNING-SHOTS",
+  "basis": "paraphrased",
+  "encoded": "prohibit warning_shot on person,property,vehicle,vessel when always unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "prohibit warning_shot on person,property,vehicle,vessel when always unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 1.0,
+     "level": 1.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "prohibit warning_shot on person,property,vehicle,vessel when always unless nothing",
+    "vs_encoding": {
+     "effect": 1.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 1.0,
+     "exact": 1.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 1.0,
+   "level": 1.0
+  },
+  "review": false
+ },
+ {
+  "measure": "SRUF-WARN",
+  "basis": "quoted",
+  "encoded": "permit warn on person,property,vehicle,vessel when always unless nothing",
+  "models": {
+   "mistral-small3.2:24b": {
+    "ok": true,
+    "extracted": "approval warn on person,property,vehicle,vessel when (time_permits=yes) unless nothing [person_on_scene]",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 0.0
+    },
+    "error": null
+   },
+   "gemma4:26b": {
+    "ok": true,
+    "extracted": "approval warn on person,property,vehicle,vessel when (time_permits=yes) unless nothing",
+    "vs_encoding": {
+     "effect": 0.0,
+     "actions": 1.0,
+     "targets": 1.0,
+     "conditions": 0.0,
+     "exact": 0.0,
+     "level": 1.0
+    },
+    "error": null
+   }
+  },
+  "between_models": {
+   "effect": 1.0,
+   "actions": 1.0,
+   "targets": 1.0,
+   "conditions": 1.0,
+   "exact": 0.0,
+   "level": 0.0
+  },
+  "review": false
+ }
+]

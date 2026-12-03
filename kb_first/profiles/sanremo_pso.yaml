@@ -1,0 +1,121 @@
+# Peace support operation profile assembled from Sanremo Handbook measures. Quoted measures keep their
+# numbers; designed measures say which series they are modeled on.
+id: sanremo_pso
+title: Peace support operation (Sanremo Handbook measures)
+description: Self-defence with unit self-defence limited to non-deadly force (11 B), protection of designated persons, no warning shots (23 A) or disabling fire (24 A), detention of serious offenders (25 J) and protection of Force property (40 C), under the Handbook's restrictive approach.
+loac: ihl_api
+closure: restrictive
+conflict_policy: none
+source:
+  closure: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "para. 19", url: "https://iihl.org/?p=16738", basis: quoted, quote: "This Handbook adopts a 'restrictive' approach to authorisation."}
+requests:
+  - [warn, person]
+  - [warn, vehicle]
+  - [nonlethal_force, person]
+  - [warning_shot, person]
+  - [warning_shot, vehicle]
+  - [disabling_fire, vehicle]
+  - [deadly_force, person]
+  - [detain, person]
+measures:
+  - id: SR-SELF-DEFENCE
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, warning_shot, disabling_fire, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_force: true}
+      - {hostile_intent: true, threat_to_force: true}
+    priority: 100
+    duties: [warn_if_time_permits, minimum_force]
+    tags: [self_defense]
+    text: All necessary and proportional means and actions may be used in self-defence, subject to any limits in Series 10 or 11.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "para. 10", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-11B
+    layer: mission
+    effect: permit
+    actions: [warn, nonlethal_force]
+    when:
+      - {hostile_act: true, threat_to_force: true}
+      - {hostile_intent: true, threat_to_force: true}
+    priority: 110
+    tags: [self_defense_limit]
+    text: Use of non-deadly force in unit self-defence is permitted.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex B, measure 11 B", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-11B-LIMIT
+    layer: mission
+    effect: prohibit
+    actions: [deadly_force]
+    when:
+      - {hostile_act: true, threat_to_force: true}
+      - {hostile_intent: true, threat_to_force: true}
+    unless:
+      - {individual_threatened: true}
+    priority: 110
+    priority_basis: assumed
+    tags: [self_defense_limit]
+    text: Selecting 11 B limits unit self-defence to non-deadly force; individual self-defence is not limited.
+    source: {doc: encoder, loc: "reading of the selection of 11 B in Series 11", basis: designed}
+  - id: SR-12-PROTECT
+    layer: mission
+    effect: permit
+    actions: [warn, nonlethal_force, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_others: true}
+      - {hostile_intent: true, threat_to_others: true}
+    priority: 60
+    duties: [warn_if_time_permits, minimum_force]
+    text: Use of force, up to and including deadly force, for the protection of designated persons is permitted.
+    source: {doc: encoder, loc: "modeled on Series 12 (Use of Force for the Protection of Others)", basis: designed}
+  - id: SR-23A
+    layer: mission
+    effect: prohibit
+    actions: [warning_shot]
+    priority: 60
+    text: Firing of warning shots is prohibited.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex B, measure 23 A", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-24A
+    layer: mission
+    effect: prohibit
+    actions: [disabling_fire]
+    priority: 60
+    text: Use of disabling fire is prohibited.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex B, measure 24 A", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-25J
+    layer: mission
+    effect: permit
+    actions: [detain, nonlethal_force, deadly_force]
+    when: {serious_offense: true}
+    priority: 60
+    duties: [minimum_force]
+    text: Use of force, up to and including deadly force, to detain (SPECIFY persons) in (SPECIFY circumstances), is permitted. Specified as persons for whom there is probable cause of a serious offense involving a threat of death or serious bodily harm.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex B, measure 25 J", url: "https://iihl.org/?p=16738", basis: quoted, note: "The specification of persons and circumstances is designed."}
+  - id: SR-40C
+    layer: mission
+    effect: permit
+    actions: [nonlethal_force, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_property: true}
+      - {hostile_intent: true, threat_to_property: true}
+    priority: 60
+    duties: [minimum_force]
+    text: Use of force, up to and including deadly force, to protect property belonging to the Force is permitted.
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex B, measure 40 C", url: "https://iihl.org/?p=16738", basis: quoted}
+  - id: SR-60-WARN
+    layer: mission
+    effect: permit
+    actions: [warn]
+    priority: 50
+    text: Warnings, including verbal and visual warnings, are permitted.
+    source: {doc: encoder, loc: "modeled on Series 60 (Warnings)", basis: designed}
+standards:
+  hostile_intent:
+    level: null
+    indicators: true
+    source: {doc: Sanremo Handbook on Rules of Engagement (2009), loc: "Annex A, Appendix 4, para. 4.1(a)", url: "https://iihl.org/?p=16738", basis: quoted, quote: "Hostile intent is the threat of the imminent use of force."}
+assessors:
+  hostile_intent:
+    holder: on_scene_commander
+    covers: [factual, standard]
+    source: {doc: encoder, basis: designed, note: "Who assesses hostile intent is set per operation; the on-scene commander is assumed here."}
+doubt_rules: {}
+invariants: [self_defense_limited_only_by_tag, loac_ceiling_drafting, approval_names_authority, evidence_monotonicity, no_dead_measures]

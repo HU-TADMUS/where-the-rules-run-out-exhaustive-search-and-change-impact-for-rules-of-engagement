@@ -1,0 +1,173 @@
+{
+ "profile": "sanremo_maritime",
+ "issues": [
+  {
+   "type": "brittle_boundary",
+   "profile": "sanremo_maritime",
+   "request": "attack@vessel",
+   "key": "brittle_boundary|attack@vessel|pid",
+   "severity": "medium",
+   "summary": "For attack@vessel the verdict flips between permitted and prohibited at the stated standard for pid (reasonably_certain), which is hard to observe and has no stated indicators.",
+   "measures": [
+    "SR-30A",
+    "SR-31-PID"
+   ],
+   "preds": [
+    "pid"
+   ],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "standard": "reasonably_certain",
+    "below": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "SR-31-PID"
+     ],
+     "applicable": [
+      "SR-30A",
+      "SR-31-PID"
+     ],
+     "duties": [],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": [
+      "SR-30A"
+     ]
+    },
+    "at_or_above": {
+     "status": "permitted",
+     "param": "",
+     "decisive": [
+      "SR-30A"
+     ],
+     "applicable": [
+      "SR-30A"
+     ],
+     "duties": [
+      "verify_military_objective"
+     ],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 2,
+   "amendments": [
+    {
+     "amendment": "set_indicators",
+     "description": "State a qualitative standard or observable indicators for pid (guidance, no threshold; no change in outcomes).",
+     "params": {
+      "pred": "pid"
+     },
+     "closes_issue": true,
+     "new_issues": [],
+     "n_new_issues": 0,
+     "n_closed_issues": 2,
+     "changed_scenarios": 0,
+     "uncertain_changed": 0,
+     "directions": {},
+     "truth_moves": {},
+     "loosening_moves": 0
+    }
+   ]
+  },
+  {
+   "type": "brittle_boundary",
+   "profile": "sanremo_maritime",
+   "request": "attack@property",
+   "key": "brittle_boundary|attack@property|pid",
+   "severity": "medium",
+   "summary": "For attack@property the verdict flips between permitted and prohibited at the stated standard for pid (reasonably_certain), which is hard to observe and has no stated indicators.",
+   "measures": [
+    "SR-30A",
+    "SR-31-PID"
+   ],
+   "preds": [
+    "pid"
+   ],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "standard": "reasonably_certain",
+    "below": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "SR-31-PID"
+     ],
+     "applicable": [
+      "SR-30A",
+      "SR-31-PID"
+     ],
+     "duties": [],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": [
+      "SR-30A"
+     ]
+    },
+    "at_or_above": {
+     "status": "permitted",
+     "param": "",
+     "decisive": [
+      "SR-30A"
+     ],
+     "applicable": [
+      "SR-30A"
+     ],
+     "duties": [
+      "verify_military_objective"
+     ],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 2,
+   "amendments": [
+    {
+     "amendment": "set_indicators",
+     "description": "State a qualitative standard or observable indicators for pid (guidance, no threshold; no change in outcomes).",
+     "params": {
+      "pred": "pid"
+     },
+     "closes_issue": true,
+     "new_issues": [],
+     "n_new_issues": 0,
+     "n_closed_issues": 2,
+     "changed_scenarios": 0,
+     "uncertain_changed": 0,
+     "directions": {},
+     "truth_moves": {},
+     "loosening_moves": 0
+    }
+   ]
+  }
+ ]
+}

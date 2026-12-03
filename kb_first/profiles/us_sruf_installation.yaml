@@ -1,0 +1,99 @@
+# Domestic installation security under the US Standing Rules for the Use of Force (CJCSI 3121.01B Encl. L,
+# unclassified), as described in the Domestic Operational Law Handbook (2011), chapter 11. Most entries are
+# paraphrased because the handbook quotes only fragments of the SRUF.
+id: us_sruf_installation
+title: Domestic installation security (US SRUF, unclassified)
+description: Self-defense, defense of others, protection of vital assets and response to serious offenses, with deadly force only as a last resort, warnings when time permits and no warning shots, outside armed conflict.
+loac: none
+closure: restrictive
+conflict_policy: none
+source:
+  closure: {doc: "Domestic Operational Law Handbook (2011) ch. 11", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased, note: "The SRUF authorize deadly force only in enumerated circumstances."}
+requests:
+  - [warn, person]
+  - [warn, vehicle]
+  - [nonlethal_force, person]
+  - [warning_shot, person]
+  - [warning_shot, vehicle]
+  - [deadly_force, person]
+  - [detain, person]
+measures:
+  - id: SRUF-SD
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_force: true}
+      - {hostile_intent: true, threat_to_force: true}
+    priority: 100
+    duties: [warn_if_time_permits, minimum_force, lesser_means_first]
+    tags: [self_defense]
+    text: Unit commanders retain the inherent right and obligation to respond to a hostile act or demonstrated hostile intent, and individuals may use deadly force when it appears reasonably necessary unless a unit commander directs otherwise.
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased}
+  - id: SRUF-LAST-RESORT
+    layer: standing
+    effect: prohibit
+    actions: [deadly_force]
+    when: {lesser_means_feasible: true}
+    priority: 110
+    text: Deadly force is to be used only when all lesser means have failed or cannot be reasonably employed.
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L", loc: "para. 5.c", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: quoted}
+  - id: SRUF-OTHERS
+    layer: standing
+    effect: permit
+    actions: [nonlethal_force, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_others: true}
+      - {hostile_intent: true, threat_to_others: true}
+    priority: 90
+    duties: [warn_if_time_permits, minimum_force]
+    text: Force, including deadly force, may be used in defense of non-DoD persons in the vicinity when directly related to the assigned mission.
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased}
+  - id: SRUF-VITAL
+    layer: standing
+    effect: permit
+    actions: [deadly_force]
+    when: {vital_asset_threatened: true}
+    priority: 90
+    duties: [warn_if_time_permits, minimum_force]
+    text: Deadly force may be used to prevent the actual theft or sabotage of assets vital to national security or of inherently dangerous property.
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased}
+  - id: SRUF-SERIOUS
+    layer: standing
+    effect: permit
+    actions: [nonlethal_force, deadly_force, detain]
+    when: {serious_offense: true}
+    priority: 90
+    duties: [warn_if_time_permits, minimum_force]
+    text: Force, including deadly force, may be used to prevent a serious offense against persons, to prevent escape, or to apprehend a person when there is probable cause of a serious offense.
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased}
+  - id: SRUF-NO-WARNING-SHOTS
+    layer: standing
+    effect: prohibit
+    actions: [warning_shot]
+    priority: 95
+    text: Warning shots are not authorized for land forces.
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased, note: "The handbook states that the SRUF generally prohibit warning shots for land forces; the rule text itself is not quoted there."}
+  - id: SRUF-WARN
+    layer: standing
+    effect: permit
+    actions: [warn]
+    priority: 50
+    text: When time and circumstances permit, the threatening force should be warned and given the opportunity to withdraw or cease threatening actions.
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11, on SRUF Encl. L", loc: "para. 5.a", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: quoted}
+standards:
+  hostile_intent:
+    level: null
+    indicators: false
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased, note: "Force is judged by whether it appears reasonably necessary; no evidential standard for hostile intent is stated."}
+assessors:
+  hostile_intent:
+    holder: any_level
+    covers: [factual, standard]
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased, note: "Individuals judge whether deadly force appears reasonably necessary, unless a unit commander directs otherwise."}
+  lesser_means_feasible:
+    holder: any_level
+    covers: [factual]
+    source: {doc: "Domestic Operational Law Handbook (2011) ch. 11", loc: "para. 5.c", url: "https://sites.duke.edu/lawfire/files/2018/11/Extdomestic-law-handbook-2011.pdf", basis: paraphrased, note: "Whether lesser means can reasonably be employed is judged by the person using force."}
+doubt_rules: {}
+invariants: [self_defense_unrestricted, approval_names_authority, evidence_monotonicity, no_dead_measures]

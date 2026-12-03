@@ -1,0 +1,61 @@
+# Additional Protocol I (1977) to the Geneva Conventions, for multinational profiles built from the Sanremo Handbook.
+# Art. 50(1) presumes civilian status for persons in case of doubt; Art. 52(3) presumes non-use only for objects
+# normally dedicated to civilian purposes, which this vocabulary cannot distinguish, so for vehicles, vessels and
+# property the doubt is left to the commander's judgment, subject to the Art. 57(2)(a)(i) duty to verify.
+# Art. 49(3) limits the section containing Arts. 50 to 52 at sea; attacks on vessels in the maritime profile are
+# governed here only by distinction and proportionality, which customary law of naval warfare shares.
+# Alternative reading of doubt (as in several States' statements on Art. 50, for example the United Kingdom's 1998
+# ratification statement): the presumption applies to substantial doubt that remains after the information
+# reasonably available has been assessed. Encoded as covering factual doubt only; intermediate evidence about a
+# person is left to the commander's judgment.
+id: ihl_api_substantial
+title: Additional Protocol I layer, presumption for substantial doubt only (alternative reading)
+measures:
+  - id: IHL-HDC
+    effect: prohibit
+    actions: [deadly_force, attack, indirect_fire]
+    target_types: [person]
+    when: {hors_de_combat: true}
+    priority: 1000
+    text: A person who is recognized or who, in the circumstances, should be recognized to be hors de combat shall not be made the object of attack.
+    source: {doc: Additional Protocol I (1977), loc: "Art. 41(1)", basis: quoted, note: "The knowledge standard (should be recognized in the circumstances) is carried by the assessor for hors_de_combat."}
+  - id: IHL-DIST
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {military_objective: false}
+    priority: 1000
+    text: Attacks shall be directed only against military objectives.
+    source: {doc: Additional Protocol I (1977), loc: "Art. 48; Art. 51(2)-(3) for persons; Art. 52(2) for objects", basis: paraphrased}
+  - id: IHL-PROP
+    effect: prohibit
+    actions: [attack, indirect_fire]
+    when: {excessive_incidental_harm: true}
+    priority: 1000
+    text: An attack is prohibited if it may be expected to cause incidental harm that would be excessive in relation to the concrete and direct military advantage anticipated.
+    source: {doc: Additional Protocol I (1977), loc: "Art. 51(5)(b)", basis: paraphrased}
+standards:
+  military_objective:
+    level: null
+    indicators: true
+    source: {doc: Additional Protocol I (1977), loc: "Art. 52(2); Art. 57(2)(a)(i)", basis: paraphrased, note: "Military objectives are defined by stated elements (effective contribution to military action; definite military advantage); no threshold on the evidence scale."}
+doubt_rules:
+  military_objective:
+    resolve_to: false
+    covers: [factual]
+    source: {doc: Additional Protocol I (1977), loc: "Art. 50(1); United Kingdom statement (h) on ratification", basis: paraphrased, quote: "In case of doubt whether a person is a civilian, that person shall be considered to be a civilian.", note: "Substantial-doubt reading: the presumption applies to doubt that remains after the information reasonably available has been assessed, encoded as factual doubt. A finer encoding would also cover the lowest intermediate level ('suspected'), which needs level-specific doubt rules. For other targets, as in ihl_api."}
+assessors:
+  military_objective:
+    holder: commander
+    covers: [standard]
+    source: {doc: encoder, loc: "Art. 52(2) and Art. 57(2)(a)(i)", basis: designed, note: "Inconclusive evidence is left to the commander's judgment, subject to the duty to verify."}
+  hors_de_combat:
+    holder: person_on_scene
+    covers: [factual]
+    source: {doc: "Additional Protocol I (1977); DoD Law of War Manual", loc: "AP I Art. 41(1)-(2)", basis: paraphrased, note: "An objective standard: whether the person should, in the circumstances, be recognized as hors de combat (for example by a clearly expressed intention to surrender), assessed by whoever uses force or orders the attack."}
+  excessive_incidental_harm:
+    holder: commander
+    covers: [factual]
+    source: {doc: encoder, loc: proportionality, basis: designed, note: "Proportionality is treated as the commander's good-faith judgment on the information available."}
+action_duties:
+  attack: [verify_military_objective]
+  indirect_fire: [verify_military_objective]

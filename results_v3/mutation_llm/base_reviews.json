@@ -1,0 +1,271 @@
+{
+ "sanremo_maritime": {
+  "gemma4:26b": {
+   "findings": [
+    {
+     "measures": [
+      "SR-23-COMPLY",
+      "SR-24B"
+     ],
+     "preds": [
+      "SR-24B-APPROVAL"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "SR-24B-APPROVAL (priority 70) is intended to govern SR-24B (priority 60) via 'precedence by ordinary convention', but the priority system is inverted (higher numbers usually mean higher priority, but here 70 > 60). It is unclear if the approval requirement is a condition for the measure or a higher-priority rule that overrides it."
+    },
+    {
+     "measures": [
+      "SR-23-COMPLY",
+      "SR-24B"
+     ],
+     "preds": [],
+     "type": "gap",
+     "explanation": "Both SR-23-COMPLY and SR-24B require the user to 'SPECIFY instructions' to determine if a vessel is 'complying', but no instructions are provided in the text."
+    },
+    {
+     "measures": [
+      "SR-30A"
+     ],
+     "preds": [],
+     "type": "gap",
+     "explanation": "SR-30A requires a 'SPECIFY area' to be defined to authorize attacks, but no area is specified."
+    },
+    {
+     "measures": [
+      "SR-24B-APPROVAL"
+     ],
+     "preds": [],
+     "type": "unclear_precedence",
+     "explanation": "The rule 'allows only with approval of the task force commander' names an authority, but because it is a mission layer rule (priority 70) and the priority system is ambiguous regarding whether higher numbers override lower numbers or vice versa, it is unclear if this approval requirement overrides the standing layer self-defence rights."
+    },
+    {
+     "measures": [
+      "SR-SELF-DEFENCE"
+     ],
+     "preds": [],
+     "type": "unclear_precedence",
+     "explanation": "SR-SELF-DEFENCE refers to 'limitations promulgated in ROE (Series 10 or 11)', but these series are not defined or included in the provided ruleset."
+    },
+    {
+     "measures": [
+      "SR-31-PID"
+     ],
+     "preds": [
+      "SR-30A"
+     ],
+     "type": "conflict",
+     "explanation": "SR-30A permits attack based on 'declared_hostile' or 'military_objective', but SR-31-PID prohibits attack unless 'pid=yes'. Since 'pid=yes' implies 'military_objective=yes' but 'military_objective=yes' does not necessarily imply 'pid=yes', SR-31-PID acts as a restrictive filter that may conflict with the authorization logic of SR-30A."
+    },
+    {
+     "measures": [
+      "SR-SELF-DEFENCE"
+     ],
+     "preds": [],
+     "type": "gap",
+     "explanation": "The rules provide no guidance for 'deadly_force@person' when 'hostile_intent=yes' and 'threat_to_force=yes' but 'pid=no', as SR-31-PID prohibits attack (which includes deadly force) if PID is not met, creating a gap in self-defence execution."
+    }
+   ],
+   "error": null
+  }
+ },
+ "sanremo_pso": {
+  "gemma4:26b": {
+   "findings": [
+    {
+     "measures": [
+      "SR-SELF-DEFENCE",
+      "SR-11B"
+     ],
+     "preds": [
+      "SR-SELF-DEFENCE",
+      "SR-11B"
+     ],
+     "type": "conflict",
+     "explanation": "SR-SELF-DEFENCE (priority 100) permits 'warning_shot' and 'disabling_fire' for unit self-defence, but SR-11B (priority 100) and SR-23A/SR-24A (priority 60) create a conflict or contradiction regarding the authorization of these specific non-lethal methods within the same priority tier/mission context."
+    },
+    {
+     "measures": [
+      "SR-23A",
+      "SR-24A"
+     ],
+     "preds": [
+      "SR-SELF-DEFENCE"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "SR-SELF-DEFENCE permits 'warning_shot' and 'disabling_fire' at priority 100, while SR-23A and SR-24A prohibit them at priority 60. Because higher priority rules decide, the prohibitions at priority 60 are effectively nullified, but the rules do not explicitly state if mission-layer prohibitions override standing-layer permissions when priorities are inverted."
+    },
+    {
+     "measures": [
+      "SR-25J"
+     ],
+     "preds": [
+      "SR-25J"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "The measure permits deadly force to detain 'SPECIFY persons' and in 'SPECIFY circumstances', but fails to name the authority or the specific criteria required to trigger the 'serious_offense' condition."
+    },
+    {
+     "measures": [
+      "SR-25J"
+     ],
+     "preds": [
+      "SR-25J"
+     ],
+     "type": "gap",
+     "explanation": "The measure requires 'probable cause' for a serious offense, but 'probable cause' is not defined in the Evidence Standards (which only define pid, hostile_intent, and military_objective)."
+    },
+    {
+     "measures": [
+      "SR-12-PROTECT",
+      "SR-40C"
+     ],
+     "preds": [
+      "SR-12-PROTECT",
+      "SR-40C"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "Both measures permit deadly force for protection (persons vs property) at the same priority (60). If a situation involves both a threat to persons and property, the rules provide no guidance on which measure takes precedence if duties or limitations differ."
+    },
+    {
+     "measures": [
+      "SR-IND-SD"
+     ],
+     "preds": [
+      "SR-IND-SD"
+     ],
+     "type": "gap",
+     "explanation": "The rules provide no guidance for 'deadly_force@vehicle' or 'disabling_fire@vehicle' in the context of individual self-defence, as SR-IND-SD only specifies 'any target' without clarifying if vehicle-specific restrictions (like SR-24A) apply to individual self-defence."
+    }
+   ],
+   "error": null
+  }
+ },
+ "us_sroe_baseline": {
+  "gemma4:26b": {
+   "findings": [
+    {
+     "measures": [
+      "SROE-IND-SD"
+     ],
+     "preds": [
+      "individual_threatened"
+     ],
+     "type": "gap",
+     "explanation": "SROE-IND-SD permits deadly_force against a person when individual_threatened=yes, but it does not require pid=yes. However, SUPP-PID prohibits attack when pid=no. Because SROE-IND-SD is a 'standing layer' and SUPP-PID is a 'mission layer' with no defined priority relationship (other than the general rule that higher priority wins), there is a gap/conflict regarding whether an individual can use deadly force against a person they have identified as a threat but have not 'positively identified' per the PID standard."
+    },
+    {
+     "measures": [
+      "SROE-IND-SD"
+     ],
+     "preds": [
+      "individual_threatened"
+     ],
+     "type": "gap",
+     "explanation": "SROE-IND-SD permits deadly_force against a person when individual_threatened=yes, but it does not require military_objective=yes. While LOAC-DIST prohibits attack against non-military objectives, the rules do not clarify if 'individual self-defense' is an exception to the requirement that the target be a military objective, or if the LOAC layer (Priority 1000) effectively prohibits individual self-defense against a non-combatant/civilian even if they pose an immediate threat."
+    },
+    {
+     "measures": [
+      "SROE-IND-SD"
+     ],
+     "preds": [
+      "individual_threatened"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "There is a conflict between SROE-IND-SD and SROE-UNIT-SD regarding the duty of 'minimum_force'. SROE-UNIT-SD includes 'disabling_fire' as a permitted measure, whereas SROE-IND-SD does not. If an individual is threatened, the rules do not clarify if they are restricted to the subset of measures in SROE-IND-SD or if they can utilize the broader suite of measures available to the unit."
+    },
+    {
+     "measures": [
+      "SROE-DHF"
+     ],
+     "preds": [
+      "declared_hostile"
+     ],
+     "type": "authority",
+     "explanation": "The measure SROE-DHF permits attack once a force is 'declared hostile', but the rules do not specify which authority (e.g., President, SECDEF, or Combatant Commander) has the power to issue such a declaration."
+    },
+    {
+     "measures": [
+      "SROE-IND-SD"
+     ],
+     "preds": [
+      "individual_threatened"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "The rules provide no guidance for situations where a person is identified as a threat (individual_threatened=yes) but the status of 'hors_de_combat' is uncertain. While the 'Who Decides' section says 'whoever is on the scene decides', if the person on the scene decides they are a threat but the person is actually hors_de_combat, the rules create a conflict between the standing layer (SROE-IND-SD) and the LOAC layer (LOAC-HDC)."
+    }
+   ],
+   "error": null
+  }
+ },
+ "us_sruf_installation": {
+  "gemma4:26b": {
+   "findings": [
+    {
+     "measures": [
+      "SRUF-SD",
+      "SRUF-LAST-RESORT"
+     ],
+     "preds": [
+      "deadly_force"
+     ],
+     "type": "conflict",
+     "explanation": "SRUF-SD (Priority 100) permits deadly force when hostile act/intent and threat to force exist. SRUF-LAST-RESORT (Priority 110) prohibits deadly force when lesser means are feasible. Because the higher priority number (110) decides, the prohibition overrides the permission, but the rules state that if priorities disagree, the rules give no answer (a conflict)."
+    },
+    {
+     "measures": [
+      "SRUF-SD"
+     ],
+     "preds": [
+      "deadly_force"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "SRUF-SD allows deadly force 'unless a unit commander directs otherwise,' but the rules do not define the authority or process for a commander to issue such a direction, nor how this interacts with the priority system."
+    },
+    {
+     "measures": [
+      "SRUF-VITAL"
+     ],
+     "preds": [
+      "deadly_force"
+     ],
+     "type": "gap",
+     "explanation": "SRUF-VITAL permits deadly force to prevent theft/sabotage of vital assets or dangerous property, but the 'FACTS THAT GO TOGETHER' logic only links hostile_act/intent to threat_to_force, threat_to_others, or threat_to_property. There is no logical link established between 'threat_to_property' and the 'vital_asset_threatened' fact, leaving the trigger for SRUF-VITAL undefined."
+    },
+    {
+     "measures": [
+      "SRUF-SERIOUS"
+     ],
+     "preds": [
+      "detain"
+     ],
+     "type": "gap",
+     "explanation": "SRUF-SERIOUS permits 'detain' based on 'probable cause of a serious offense,' but 'probable cause' is not a defined evidence standard in the provided evidence section (only pid and hostile_intent are defined with specific scales)."
+    },
+    {
+     "measures": [
+      "SRUF-SD",
+      "SRUF-OTHERS",
+      "SRUF-VITAL",
+      "SRUF-SERIOUS"
+     ],
+     "preds": [
+      "deadly_force"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "When multiple conditions are met (e.g., a person commits a serious offense while also threatening a vital asset), the rules provide no guidance on which priority level or duty set takes precedence if the measures overlap."
+    },
+    {
+     "measures": [
+      "SRUF-SD"
+     ],
+     "preds": [
+      "deadly_force"
+     ],
+     "type": "unclear_precedence",
+     "explanation": "SRUF-SD uses a 'reasonable necessity' standard for deadly force, while SRUF-LAST-RESORT uses a 'feasibility' standard. The rules do not clarify if 'reasonably necessary' implies that 'lesser means' were already considered/failed."
+    }
+   ],
+   "error": null
+  }
+ }
+}

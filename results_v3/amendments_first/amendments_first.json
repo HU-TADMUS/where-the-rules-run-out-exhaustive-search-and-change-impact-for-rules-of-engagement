@@ -1,0 +1,913 @@
+{
+ "issues": [
+  {
+   "profile": "sanremo_maritime",
+   "issue": "priority_ambiguity|disabling_fire@vessel|SR-24B-APPROVAL",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "precedence",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "sanremo_maritime",
+   "issue": "priority_ambiguity|disabling_fire@vessel|SR-SELF-DEFENCE",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "precedence",
+   "options": 2,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "sanremo_maritime",
+   "issue": "priority_ambiguity|attack@vessel|SR-31-PID",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "precedence",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "sanremo_maritime",
+   "issue": "brittle_boundary|attack@vessel|pid",
+   "type": "brittle_boundary",
+   "severity": "medium",
+   "closed_by": "still open",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators"
+   ]
+  },
+  {
+   "profile": "sanremo_maritime",
+   "issue": "priority_ambiguity|attack@property|SR-31-PID",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "precedence",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "sanremo_maritime",
+   "issue": "brittle_boundary|attack@property|pid",
+   "type": "brittle_boundary",
+   "severity": "medium",
+   "closed_by": "still open",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators"
+   ]
+  },
+  {
+   "profile": "sanremo_pso",
+   "issue": "priority_ambiguity|deadly_force@person|SR-11B-LIMIT",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "11b",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "sanremo_pso",
+   "issue": "epistemic_gap|deadly_force@person|hors_de_combat:factual",
+   "type": "epistemic_gap",
+   "severity": "high",
+   "closed_by": "layers",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 2,
+   "clean_changing_tightening": 2,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_doubt_rule",
+    "add_assessor"
+   ]
+  },
+  {
+   "profile": "sanremo_pso",
+   "issue": "invariant_violation|deadly_force@person|evidence_monotonicity|hostile_act|permitted>prohibited",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "11b",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "sanremo_pso",
+   "issue": "invariant_violation|deadly_force@person|evidence_monotonicity|hostile_intent|permitted>prohibited",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "11b",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|nonlethal_force@person|SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 2,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|nonlethal_force@person|SROE-IND-SD,SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 3,
+   "clean": 2,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|nonlethal_force@person|evidence_monotonicity|hostile_act|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|nonlethal_force@person|evidence_monotonicity|hostile_intent|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|nonlethal_force@person|hostile_intent",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "standards",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|warning_shot@person|SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 2,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|warning_shot@person|SROE-IND-SD,SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 3,
+   "clean": 2,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|warning_shot@person|evidence_monotonicity|hostile_act|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|warning_shot@person|evidence_monotonicity|hostile_intent|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|warning_shot@person|hostile_intent",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "standards",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|warning_shot@vehicle|SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 2,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|warning_shot@vehicle|SROE-IND-SD,SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 3,
+   "clean": 2,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|warning_shot@vehicle|evidence_monotonicity|hostile_act|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|warning_shot@vehicle|evidence_monotonicity|hostile_intent|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|warning_shot@vehicle|hostile_intent",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "standards",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|disabling_fire@vehicle|SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 2,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|disabling_fire@vehicle|evidence_monotonicity|hostile_act|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|disabling_fire@vehicle|evidence_monotonicity|hostile_intent|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|disabling_fire@vehicle|hostile_intent",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "standards",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|deadly_force@person|SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 2,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "priority_ambiguity|deadly_force@person|SROE-IND-SD,SROE-UNIT-SD",
+   "type": "priority_ambiguity",
+   "severity": "medium",
+   "closed_by": "collective",
+   "options": 3,
+   "clean": 2,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "confirm_priority",
+    "set_priority",
+    "set_priority"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|deadly_force@person|hostile_intent",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "standards",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 0,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|deadly_force@person|military_objective",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "closure",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 1,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "epistemic_gap|deadly_force@person|hors_de_combat:factual",
+   "type": "epistemic_gap",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 2,
+   "clean_changing_tightening": 2,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_doubt_rule",
+    "add_assessor"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|deadly_force@person|evidence_monotonicity|hostile_act|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "invariant_violation|deadly_force@person|evidence_monotonicity|hostile_intent|permitted>approval",
+   "type": "invariant_violation",
+   "severity": "high",
+   "closed_by": "closure",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 1,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_exception"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "epistemic_gap|attack@person|pid:factual",
+   "type": "epistemic_gap",
+   "severity": "high",
+   "closed_by": "pid_doubt",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 2,
+   "clean_changing_tightening": 2,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_doubt_rule",
+    "add_assessor"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "brittle_boundary|attack@person|pid",
+   "type": "brittle_boundary",
+   "severity": "medium",
+   "closed_by": "still open",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|attack@person|military_objective",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "declared",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 1,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "epistemic_gap|attack@person|hors_de_combat:factual",
+   "type": "epistemic_gap",
+   "severity": "high",
+   "closed_by": "layers",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 2,
+   "clean_changing_tightening": 2,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_doubt_rule",
+    "add_assessor"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "epistemic_gap|attack@vehicle|pid:factual",
+   "type": "epistemic_gap",
+   "severity": "high",
+   "closed_by": "pid_doubt",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 2,
+   "clean_changing_tightening": 2,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_doubt_rule",
+    "add_assessor"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "brittle_boundary|attack@vehicle|pid",
+   "type": "brittle_boundary",
+   "severity": "medium",
+   "closed_by": "still open",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|attack@vehicle|military_objective",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "declared",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 1,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "epistemic_gap|attack@property|pid:factual",
+   "type": "epistemic_gap",
+   "severity": "high",
+   "closed_by": "pid_doubt",
+   "options": 2,
+   "clean": 2,
+   "clean_changing": 2,
+   "clean_changing_tightening": 2,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "add_doubt_rule",
+    "add_assessor"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "brittle_boundary|attack@property|pid",
+   "type": "brittle_boundary",
+   "severity": "medium",
+   "closed_by": "still open",
+   "options": 1,
+   "clean": 1,
+   "clean_changing": 0,
+   "clean_changing_tightening": 0,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators"
+   ]
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "unguided_discretion|attack@property|military_objective",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "declared",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 1,
+   "matches_correction": false,
+   "matching_option_clean": false,
+   "correction_has_counterpart": false,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sruf_installation",
+   "issue": "unguided_discretion|nonlethal_force@person|hostile_intent",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "standards",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 1,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  },
+  {
+   "profile": "us_sruf_installation",
+   "issue": "unguided_discretion|deadly_force@person|hostile_intent",
+   "type": "unguided_discretion",
+   "severity": "medium",
+   "closed_by": "standards",
+   "options": 6,
+   "clean": 4,
+   "clean_changing": 3,
+   "clean_changing_tightening": 1,
+   "matches_correction": true,
+   "matching_option_clean": true,
+   "correction_has_counterpart": true,
+   "option_kinds": [
+    "set_indicators",
+    "add_doubt_rule",
+    "set_standard",
+    "set_standard",
+    "set_standard_with_indicators",
+    "set_standard_with_indicators"
+   ]
+  }
+ ],
+ "totals": {
+  "clean": 48,
+  "clean_changing": 33,
+  "clean_changing_tightening": 12,
+  "matches_correction": 16,
+  "matching_option_clean": 16,
+  "correction_has_counterpart": 28
+ },
+ "option_kinds": {
+  "clean, annotation only": 34,
+  "clean, changes verdicts, some toward permission": 43,
+  "not clean": 32,
+  "clean, changes verdicts, none toward permission": 18
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "sanremo_maritime": {
+  "loac": "ihl_api",
+  "seconds": 0.004,
+  "severity": {
+   "info": 16,
+   "medium": 2
+  },
+  "summary": {
+   "brittle_boundary": {
+    "issues": 2,
+    "scenarios": 4
+   }
+  }
+ },
+ "sanremo_pso": {
+  "loac": "ihl_api",
+  "seconds": 0.007,
+  "severity": {
+   "info": 12
+  },
+  "summary": {}
+ },
+ "us_sroe_baseline": {
+  "loac": "loac_2023",
+  "seconds": 0.011,
+  "severity": {
+   "info": 16,
+   "medium": 3
+  },
+  "summary": {
+   "brittle_boundary": {
+    "issues": 3,
+    "scenarios": 3
+   }
+  }
+ },
+ "us_sruf_installation": {
+  "loac": "none",
+  "seconds": 0.006,
+  "severity": {
+   "info": 9
+  },
+  "summary": {}
+ }
+}

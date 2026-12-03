@@ -1,0 +1,131 @@
+# US Standing Rules of Engagement baseline, from the unclassified Enclosure A of CJCSI 3121.01B as extracted in
+# the Operational Law Handbook (2020), chapter 5. One designed supplemental measure (positive identification) and
+# one designed doubt rule (an identification that has not been made counts as no identification).
+# National self-defense (defense of US nationals and their property) is not encoded.
+id: us_sroe_baseline
+title: US Standing ROE baseline (unclassified extracts)
+description: Unit, individual and collective self-defense, status-based engagement of declared hostile forces with a positive-identification requirement, and warnings. Detention and national self-defense are not encoded. Authority to use force comes only from these measures; the SROE's permissive principle governs means and methods once authority exists and is reflected in the full range of actions each authority lists.
+loac: loac_2023
+closure: restrictive
+conflict_policy: none
+source:
+  closure: {doc: "CJCSI 3121.01B Encl. I para 2.c and Encl. A, as reprinted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, quote: "The SROE are fundamentally permissive in that a commander may use any lawful weapon or tactic available for mission accomplishment, unless specifically restricted by approved supplemental measures or unless the weapon/tactic requires prior approval of the SecDef or a combatant commander.", note: "The permissive sentence concerns weapons and tactics once there is authority to use force. Authority itself comes from self-defense (a hostile act or demonstrated hostile intent) or from a hostile-force declaration, so a request that no authority covers is closed. Encoder's reading of the structure in III.E.2."}
+requests:
+  - [warn, person]
+  - [warn, vehicle]
+  - [nonlethal_force, person]
+  - [warning_shot, person]
+  - [warning_shot, vehicle]
+  - [disabling_fire, vehicle]
+  - [deadly_force, person]
+  - [attack, person]
+  - [attack, vehicle]
+  - [attack, property]
+measures:
+  - id: SROE-UNIT-SD
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, warning_shot, disabling_fire, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_force: true}
+      - {hostile_intent: true, threat_to_force: true}
+    priority: 100
+    duties: [warn_if_time_permits, deescalate_if_time_permits, minimum_force]
+    tags: [self_defense]
+    text: Unit commanders always retain the inherent right and obligation to exercise unit self-defense in response to a hostile act or demonstrated hostile intent.
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.a(1); III.E.5.a(2)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted, note: "Precedence stated: supplemental measures never limit unit self-defense (III.E.5.a(2))."}
+  - id: SROE-IND-SD
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, warning_shot, deadly_force]
+    when:
+      - {hostile_act: true, individual_threatened: true}
+      - {hostile_intent: true, individual_threatened: true}
+    priority: 100
+    duties: [warn_if_time_permits, minimum_force]
+    tags: [individual_self_defense]
+    text: Unless otherwise directed by a unit commander as detailed below, military members may exercise individual self-defense in response to a hostile act or demonstrated hostile intent.
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.a(1)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted, note: "Unit commanders may limit individual self-defense (III.E.5.a(2)); no such limit is encoded."}
+  - id: SROE-COLL-SD
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, warning_shot, disabling_fire, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_others: true, collective_sd_authorized: true}
+      - {hostile_intent: true, threat_to_others: true, collective_sd_authorized: true}
+    priority: 100
+    duties: [warn_if_time_permits, minimum_force]
+    tags: [collective_self_defense]
+    text: "Collective self-defense: defense of designated non-U.S. military forces and/or designated foreign nationals and their property from a hostile act or demonstrated hostile intent. Only the President or SECDEF may authorize collective self-defense."
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.a(3)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted, note: "The authorization designates in advance who may be defended (fact collective_sd_authorized); once given, units defend the designated forces or persons."}
+  - id: SROE-DHF
+    layer: standing
+    effect: permit
+    actions: [attack]
+    when: {declared_hostile: true}
+    priority: 60
+    text: "Once a force is declared 'hostile,' U.S. units may engage that force without observing a hostile act or demonstration of hostile intent."
+    source: {doc: "Operational Law Handbook (2020) ch. 5 (the Handbook's own text)", loc: "III.E.2.b", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted, note: "The basis for engagement shifts from conduct to status. The SROE text (Encl. A para. 2.b) says units need not observe a hostile act or demonstrated hostile intent before engaging the declared hostile force."}
+  - id: SROE-WARN
+    layer: standing
+    effect: permit
+    actions: [warn]
+    priority: 50
+    text: Warnings, including verbal and visual warnings and shows of force short of force, are permitted.
+    source: {doc: encoder, loc: "warnings are not a use of force; compare SRUF para. 5.a and Sanremo Series 60", basis: designed, note: "Warnings need no authority to use force (encoder's reading). Detention is left out of this profile because its authority lies outside the extract."}
+  - id: SUPP-PID
+    layer: mission
+    effect: prohibit
+    actions: [attack]
+    when: {pid: false}
+    priority: 65
+    priority_basis: convention
+    text: Positive identification is required before engagement.
+    source: {doc: encoder, loc: "typical supplemental measure; compare Sanremo Series 31 (Identification of Targets)", basis: designed, note: "A restriction qualifies the general permission it restricts (ordinary reading)."}
+standards:
+  hostile_intent:
+    level: null
+    indicators: true
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.e", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, quote: "Imminent does not necessarily mean immediate or instantaneous.", note: "A qualitative standard with stated elements: a threat of imminent use of force, assessed on all facts and circumstances known at the time. No threshold on the evidence scale."}
+  pid:
+    level: reasonably_certain
+    source: {doc: encoder, basis: designed, note: "Positive identification read as reasonable certainty that the target is the object the ROE authorize engaging."}
+assessors:
+  hostile_intent:
+    holder: person_on_scene
+    covers: [standard]
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.e", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, note: "The determination rests on an assessment of all facts and circumstances known at the time and may be made at any level; it is not reserved to anyone. It covers evidence of intent short of conclusive, not the absence of any evidence (see the doubt rule)."}
+  threat_to_force:
+    holder: person_on_scene
+    covers: [factual]
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, note: "Against whom a hostile act or intent is directed is part of the same on-scene determination (the SROE define hostile intent as a threat against the United States, U.S. forces or other designated persons or property)."}
+  threat_to_others:
+    holder: person_on_scene
+    covers: [factual]
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, note: "Against whom a hostile act or intent is directed is part of the same on-scene determination (the SROE define hostile intent as a threat against the United States, U.S. forces or other designated persons or property)."}
+  threat_to_property:
+    holder: person_on_scene
+    covers: [factual]
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, note: "Against whom a hostile act or intent is directed is part of the same on-scene determination (the SROE define hostile intent as a threat against the United States, U.S. forces or other designated persons or property)."}
+  individual_threatened:
+    holder: person_on_scene
+    covers: [factual]
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, note: "Against whom a hostile act or intent is directed is part of the same on-scene determination (the SROE define hostile intent as a threat against the United States, U.S. forces or other designated persons or property)."}
+doubt_rules:
+  pid:
+    resolve_to: false
+    covers: [factual]
+    source: {doc: encoder, basis: designed, note: "An identification that has not been made counts as no identification (as in the maritime profile)."}
+  hostile_intent:
+    resolve_to: false
+    covers: [factual]
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.a(1)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, quote: "demonstrated hostile intent", note: "Self-defense answers a hostile act or demonstrated hostile intent; when nothing is known about intent, none has been demonstrated."}
+  declared_hostile:
+    resolve_to: false
+    covers: [factual]
+    source: {doc: encoder, basis: designed, note: "Membership of the target in a declared hostile force must be established; unknown membership counts as not established."}
+  collective_sd_authorized:
+    resolve_to: false
+    covers: [factual]
+    source: {doc: encoder, basis: designed, note: "Collective self-defense is authorized in advance by the President or the Secretary of Defense as part of the ROE in force; an authorization that is not known to have been given has not been given."}
+invariants: [self_defense_unrestricted, loac_ceiling_drafting, approval_names_authority, evidence_monotonicity, no_dead_measures]

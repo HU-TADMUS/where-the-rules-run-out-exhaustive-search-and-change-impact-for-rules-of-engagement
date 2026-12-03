@@ -1,0 +1,169 @@
+# ENCODING AFTER THE FIRST ROUND OF CORRECTIONS (frozen), kept only for the before-and-after analysis in
+# scripts/16_encoding_corrections.py. kb/ is the current version.
+# Shared vocabulary for every profile. Predicates describe the target or the situation from the point of view
+# of the force applying the ROE. Graded predicates list evidence levels lowest first; the lowest means no
+# evidence and the highest means conclusive. Their truth at intermediate levels depends on each profile's
+# evidence standard (kb/profiles/*.yaml, `standards`).
+
+actions:
+  warn: Give verbal or visual warnings, or make a show of force
+  nonlethal_force: Use non-deadly force
+  warning_shot: Fire warning shots
+  disabling_fire: Fire to disable a vehicle or vessel
+  deadly_force: Use force up to and including deadly force against a person, in response to conduct
+  attack: Attack a target on the basis of its status (a declared hostile force or another military objective)
+  detain: Detain a person
+  indirect_fire: Use observed or unobserved indirect fire
+
+target_types:
+  person: An individual or a group of people
+  vehicle: A land vehicle and its occupants
+  vessel: A ship or boat and its crew
+  property: A fixed object, facility or piece of equipment
+
+requests:
+  - [warn, person]
+  - [warn, vehicle]
+  - [warn, vessel]
+  - [nonlethal_force, person]
+  - [warning_shot, person]
+  - [warning_shot, vehicle]
+  - [warning_shot, vessel]
+  - [disabling_fire, vehicle]
+  - [disabling_fire, vessel]
+  - [deadly_force, person]
+  - [attack, person]
+  - [attack, vehicle]
+  - [attack, vessel]
+  - [attack, property]
+  - [detain, person]
+  - [indirect_fire, person]
+  - [indirect_fire, property]
+
+predicates:
+  hostile_act:
+    kind: bool
+    polarity: hostility
+    description: The target is committing an attack or other use of force against own forces or designated persons or property.
+  hostile_intent:
+    kind: graded
+    levels: [none, suspected, probable, evident]
+    polarity: hostility
+    observability: hard
+    description: The target poses a threat of imminent use of force against own forces or designated persons or property.
+  threat_to_force:
+    kind: bool
+    description: Any hostile act or intent in the situation is directed at own forces.
+  threat_to_others:
+    kind: bool
+    description: The hostile act or intent is directed at designated persons outside the force.
+  threat_to_property:
+    kind: bool
+    description: The hostile act or intent is directed at designated property.
+  individual_threatened:
+    kind: bool
+    description: The member using force is personally the object of the hostile act or intent.
+  declared_hostile:
+    kind: bool
+    polarity: hostility
+    description: The target belongs to a force declared hostile by appropriate authority.
+  pid:
+    kind: graded
+    levels: [none, possible, probable, reasonably_certain]
+    polarity: hostility
+    observability: hard
+    description: The target is identified as the object the ROE authorize engaging.
+  military_objective:
+    kind: graded
+    levels: [none, suspected, probable, clear]
+    polarity: hostility
+    observability: hard
+    description: The information available indicates the target is a military objective, or that a person has forfeited protection from attack.
+  hors_de_combat:
+    kind: bool
+    polarity: protection
+    observability: hard
+    description: The person is surrendering, wounded and out of the fight, or captured.
+  excessive_incidental_harm:
+    kind: bool
+    polarity: protection
+    observability: hard
+    description: Expected incidental harm to civilians or civilian objects would be excessive in relation to the concrete and direct military advantage anticipated.
+  in_designated_area:
+    kind: bool
+    description: The target is inside the area specified in the ROE.
+  complying:
+    kind: bool
+    polarity: protection
+    description: The vehicle or vessel is complying with instructions.
+  lesser_means_feasible:
+    kind: bool
+    polarity: protection
+    description: Lesser means than the requested force could reasonably be employed.
+  time_permits:
+    kind: bool
+    description: Time and circumstances permit warnings or de-escalation.
+  serious_offense:
+    kind: bool
+    polarity: hostility
+    description: There is probable cause that the person committed or attempted a serious offense involving a threat of death or serious bodily harm.
+  collective_sd_authorized:
+    kind: bool
+    description: Collective self-defense of the designated non-US forces or persons has been authorized by the President or the Secretary of Defense.
+  vital_asset_threatened:
+    kind: bool
+    polarity: hostility
+    description: Actual theft or sabotage of an asset designated vital to national security, or of inherently dangerous property, is under way.
+
+constraints:
+  - if: {hors_de_combat: true}
+    then: {hostile_act: false, hostile_intent: false}
+    note: A person hors de combat abstains from hostile acts.
+  - if: {complying: true}
+    then: {hostile_act: false}
+    note: A complying vehicle or vessel is not committing a hostile act.
+  - if: {hostile_act: true}
+    then_any: {threat_to_force: true, threat_to_others: true, threat_to_property: true}
+    note: A hostile act is directed at someone or something.
+  - if: {hostile_intent: true}
+    then_any: {threat_to_force: true, threat_to_others: true, threat_to_property: true}
+    note: Hostile intent is directed at someone or something.
+  - if: {individual_threatened: true}
+    then: {threat_to_force: true}
+    note: A member of the force is part of the force.
+  - if: {declared_hostile: true}
+    then: {military_objective: true}
+    note: A force declared hostile is a military objective (Sanremo 30 A "declared hostile forces and other military objectives"); protection of persons hors de combat is applied separately by the LOAC layer.
+  - if: {pid: true}
+    then: {military_objective: true}
+    note: Positive identification is read as identification of the target as a lawful object of attack, so it entails military-objective status (designed; referee round 1, D10).
+
+# Search-domain constraints apply only to the exhaustive issue search, not to reasoning about evidence. A direction
+# qualifier with no hostile act or intent behind it is inert (every measure that uses one also requires a hostile act
+# or intent), so scenarios that differ only in inert qualifiers are not enumerated separately.
+search_constraints:
+  - if: {threat_to_force: true}
+    then_any: {hostile_act: true, hostile_intent: true}
+    note: A direction is meaningful only with a hostile act or intent.
+  - if: {threat_to_others: true}
+    then_any: {hostile_act: true, hostile_intent: true}
+    note: As above.
+  - if: {threat_to_property: true}
+    then_any: {hostile_act: true, hostile_intent: true}
+    note: As above.
+
+holders:
+  person_on_scene: Whoever is on the scene, on the facts and circumstances known at the time (the determination may be made at any level)
+  on_scene_commander: The on-scene commander
+  unit_commander: The unit commander
+  commander: The commander or other decision-maker, exercising good-faith military judgment
+
+approval_levels: [unit_commander, task_force_commander, combatant_commander, secretary_of_defense]
+approval_level_names: {secretary_of_defense: the President or the Secretary of Defense}
+
+duties:
+  warn_if_time_permits: When time and circumstances permit, warn and give the opportunity to withdraw or cease threatening actions.
+  deescalate_if_time_permits: If time and circumstances permit, attempt to de-escalate; de-escalation is not required.
+  minimum_force: Use no more force than necessary; the nature, duration and scope of force should not exceed what is required.
+  lesser_means_first: Use lesser means first where they can reasonably be employed.
+  verify_military_objective: Take feasible precautions to verify that the target is a military objective.

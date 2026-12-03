@@ -1,0 +1,967 @@
+{
+ "profile": "sanremo_maritime",
+ "loac": "ihl_api",
+ "seconds": 0.004,
+ "severity": {
+  "info": 16,
+  "medium": 2
+ },
+ "summary": {
+  "brittle_boundary": {
+   "issues": 2,
+   "scenarios": 4
+  }
+ },
+ "summary_all": {
+  "normative_gap": {
+   "issues": 6,
+   "scenarios": 32
+  },
+  "epistemic_gap": {
+   "issues": 7,
+   "scenarios": 15
+  },
+  "invariant_violation": {
+   "issues": 2,
+   "scenarios": 8
+  },
+  "brittle_boundary": {
+   "issues": 2,
+   "scenarios": 4
+  },
+  "redundant_measure": {
+   "issues": 1,
+   "scenarios": 1
+  }
+ },
+ "issues": [
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_maritime",
+   "request": "warning_shot@vessel",
+   "key": "normative_gap|warning_shot@vessel|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to warning_shot@vessel; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "complying": true,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "complying": true,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_maritime",
+   "request": "warning_shot@vessel",
+   "key": "epistemic_gap|warning_shot@vessel|complying:factual",
+   "severity": "info",
+   "summary": "For warning_shot@vessel the verdict turns on complying, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-23-COMPLY"
+   ],
+   "preds": [
+    "complying"
+   ],
+   "witness": {
+    "complying": null,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "complying": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-23-COMPLY"
+      ],
+      "applicable": [
+       "SR-23-COMPLY"
+      ],
+      "duties": [
+       "warn_if_time_permits"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_maritime",
+   "request": "disabling_fire@vessel",
+   "key": "normative_gap|disabling_fire@vessel|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to disabling_fire@vessel; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "complying": true,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "complying": true,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_maritime",
+   "request": "disabling_fire@vessel",
+   "key": "epistemic_gap|disabling_fire@vessel|complying:factual",
+   "severity": "info",
+   "summary": "For disabling_fire@vessel the verdict turns on complying, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-24B-APPROVAL"
+   ],
+   "preds": [
+    "complying"
+   ],
+   "witness": {
+    "complying": null,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "complying": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "approval",
+      "param": "task_force_commander",
+      "decisive": [
+       "SR-24B-APPROVAL"
+      ],
+      "applicable": [
+       "SR-24B",
+       "SR-24B-APPROVAL"
+      ],
+      "duties": [],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": [
+       "SR-24B"
+      ]
+     }
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_maritime",
+   "request": "disabling_fire@vessel",
+   "key": "epistemic_gap|disabling_fire@vessel|hostile_act:factual",
+   "severity": "info",
+   "summary": "For disabling_fire@vessel the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-24B-APPROVAL",
+    "SR-SELF-DEFENCE"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "complying": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "complying": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-SELF-DEFENCE"
+      ],
+      "applicable": [
+       "SR-SELF-DEFENCE",
+       "SR-24B",
+       "SR-24B-APPROVAL"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": [
+       "SR-24B",
+       "SR-24B-APPROVAL"
+      ]
+     },
+     "if_false": {
+      "status": "approval",
+      "param": "task_force_commander",
+      "decisive": [
+       "SR-24B-APPROVAL"
+      ],
+      "applicable": [
+       "SR-24B",
+       "SR-24B-APPROVAL"
+      ],
+      "duties": [],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": [
+       "SR-24B"
+      ]
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_maritime",
+   "request": "nonlethal_force@person",
+   "key": "normative_gap|nonlethal_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to nonlethal_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 10
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_maritime",
+   "request": "nonlethal_force@person",
+   "key": "epistemic_gap|nonlethal_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For nonlethal_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-SELF-DEFENCE"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-SELF-DEFENCE"
+      ],
+      "applicable": [
+       "SR-SELF-DEFENCE"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_maritime",
+   "request": "deadly_force@person",
+   "key": "normative_gap|deadly_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to deadly_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 10
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_maritime",
+   "request": "deadly_force@person",
+   "key": "epistemic_gap|deadly_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For deadly_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-SELF-DEFENCE"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hors_de_combat": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-SELF-DEFENCE"
+      ],
+      "applicable": [
+       "SR-SELF-DEFENCE"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "invariant_violation",
+   "profile": "sanremo_maritime",
+   "request": "attack@vessel",
+   "key": "invariant_violation|attack@vessel|loac_ceiling_drafting|SR-30A",
+   "severity": "info",
+   "summary": "SR-30A would allow attack@vessel, but the LOAC layer prohibits it (IHL-PROP).",
+   "measures": [
+    "SR-30A",
+    "IHL-PROP"
+   ],
+   "preds": [],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": true,
+    "in_designated_area": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": true,
+    "in_designated_area": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "invariant": "loac_ceiling_drafting",
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "IHL-PROP"
+     ],
+     "applicable": [
+      "IHL-PROP",
+      "SR-30A",
+      "SR-31-PID"
+     ],
+     "duties": [],
+     "via": "loac",
+     "assumed_priority": false,
+     "overridden": [
+      "SR-30A",
+      "SR-31-PID"
+     ]
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_maritime",
+   "request": "attack@vessel",
+   "key": "normative_gap|attack@vessel|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to attack@vessel; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": false,
+    "military_objective": "clear",
+    "pid": "reasonably_certain"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": false,
+    "military_objective": true,
+    "pid": true
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "brittle_boundary",
+   "profile": "sanremo_maritime",
+   "request": "attack@vessel",
+   "key": "brittle_boundary|attack@vessel|pid",
+   "severity": "medium",
+   "summary": "For attack@vessel the verdict flips between permitted and prohibited at the stated standard for pid (reasonably_certain), which is hard to observe and has no stated indicators.",
+   "measures": [
+    "SR-30A",
+    "SR-31-PID"
+   ],
+   "preds": [
+    "pid"
+   ],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "standard": "reasonably_certain",
+    "below": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "SR-31-PID"
+     ],
+     "applicable": [
+      "SR-30A",
+      "SR-31-PID"
+     ],
+     "duties": [],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": [
+      "SR-30A"
+     ]
+    },
+    "at_or_above": {
+     "status": "permitted",
+     "param": "",
+     "decisive": [
+      "SR-30A"
+     ],
+     "applicable": [
+      "SR-30A"
+     ],
+     "duties": [
+      "verify_military_objective"
+     ],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_maritime",
+   "request": "attack@vessel",
+   "key": "epistemic_gap|attack@vessel|in_designated_area:factual",
+   "severity": "info",
+   "summary": "For attack@vessel the verdict turns on in_designated_area, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-30A"
+   ],
+   "preds": [
+    "in_designated_area"
+   ],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": null,
+    "military_objective": "clear",
+    "pid": "reasonably_certain"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": false,
+    "military_objective": true,
+    "pid": true
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-30A"
+      ],
+      "applicable": [
+       "SR-30A"
+      ],
+      "duties": [
+       "verify_military_objective"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "invariant_violation",
+   "profile": "sanremo_maritime",
+   "request": "attack@property",
+   "key": "invariant_violation|attack@property|loac_ceiling_drafting|SR-30A",
+   "severity": "info",
+   "summary": "SR-30A would allow attack@property, but the LOAC layer prohibits it (IHL-PROP).",
+   "measures": [
+    "SR-30A",
+    "IHL-PROP"
+   ],
+   "preds": [],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": true,
+    "in_designated_area": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": true,
+    "in_designated_area": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "invariant": "loac_ceiling_drafting",
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "IHL-PROP"
+     ],
+     "applicable": [
+      "IHL-PROP",
+      "SR-30A",
+      "SR-31-PID"
+     ],
+     "duties": [],
+     "via": "loac",
+     "assumed_priority": false,
+     "overridden": [
+      "SR-30A",
+      "SR-31-PID"
+     ]
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_maritime",
+   "request": "attack@property",
+   "key": "normative_gap|attack@property|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to attack@property; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": false,
+    "military_objective": "clear",
+    "pid": "reasonably_certain"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": false,
+    "military_objective": true,
+    "pid": true
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "brittle_boundary",
+   "profile": "sanremo_maritime",
+   "request": "attack@property",
+   "key": "brittle_boundary|attack@property|pid",
+   "severity": "medium",
+   "summary": "For attack@property the verdict flips between permitted and prohibited at the stated standard for pid (reasonably_certain), which is hard to observe and has no stated indicators.",
+   "measures": [
+    "SR-30A",
+    "SR-31-PID"
+   ],
+   "preds": [
+    "pid"
+   ],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": "clear",
+    "pid": "none"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": true,
+    "military_objective": true,
+    "pid": false
+   },
+   "detail": {
+    "standard": "reasonably_certain",
+    "below": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "SR-31-PID"
+     ],
+     "applicable": [
+      "SR-30A",
+      "SR-31-PID"
+     ],
+     "duties": [],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": [
+      "SR-30A"
+     ]
+    },
+    "at_or_above": {
+     "status": "permitted",
+     "param": "",
+     "decisive": [
+      "SR-30A"
+     ],
+     "applicable": [
+      "SR-30A"
+     ],
+     "duties": [
+      "verify_military_objective"
+     ],
+     "via": "measures",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_maritime",
+   "request": "attack@property",
+   "key": "epistemic_gap|attack@property|in_designated_area:factual",
+   "severity": "info",
+   "summary": "For attack@property the verdict turns on in_designated_area, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-30A"
+   ],
+   "preds": [
+    "in_designated_area"
+   ],
+   "witness": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": null,
+    "military_objective": "clear",
+    "pid": "reasonably_certain"
+   },
+   "witness_truth": {
+    "declared_hostile": false,
+    "excessive_incidental_harm": false,
+    "in_designated_area": false,
+    "military_objective": true,
+    "pid": true
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-30A"
+      ],
+      "applicable": [
+       "SR-30A"
+      ],
+      "duties": [
+       "verify_military_objective"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 2
+  },
+  {
+   "type": "redundant_measure",
+   "profile": "sanremo_maritime",
+   "request": "-",
+   "key": "redundant_measure|-|SR-24B",
+   "severity": "info",
+   "summary": "Measure SR-24B applies but is always outranked, so it never decides an outcome.",
+   "measures": [
+    "SR-24B"
+   ],
+   "preds": [],
+   "witness": {},
+   "witness_truth": {},
+   "detail": {},
+   "count": 1
+  }
+ ]
+}

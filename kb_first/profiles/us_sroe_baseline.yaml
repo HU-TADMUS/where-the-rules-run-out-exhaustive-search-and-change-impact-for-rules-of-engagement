@@ -1,0 +1,92 @@
+# US Standing Rules of Engagement baseline, from the unclassified Enclosure A of CJCSI 3121.01B as extracted in
+# the Operational Law Handbook (2020), chapter 5. One designed supplemental measure (positive identification).
+id: us_sroe_baseline
+title: US Standing ROE baseline (unclassified extracts)
+description: Unit, individual and collective self-defense, status-based engagement of declared hostile forces and a positive-identification requirement, under the SROE's permissive approach.
+loac: loac_2023
+closure: permissive
+conflict_policy: none
+source:
+  closure: {doc: "CJCSI 3121.01B Encl. I para 2.c, as reprinted in the Operational Law Handbook (2020)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted, quote: "The SROE are fundamentally permissive in that a commander may use any lawful weapon or tactic available for mission accomplishment, unless restricted by approved supplemental measures or requiring prior approval."}
+requests:
+  - [warn, person]
+  - [warn, vehicle]
+  - [nonlethal_force, person]
+  - [warning_shot, person]
+  - [warning_shot, vehicle]
+  - [disabling_fire, vehicle]
+  - [deadly_force, person]
+  - [attack, person]
+  - [attack, vehicle]
+  - [attack, property]
+  - [detain, person]
+measures:
+  - id: SROE-UNIT-SD
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, warning_shot, disabling_fire, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_force: true}
+      - {hostile_intent: true, threat_to_force: true}
+    priority: 100
+    duties: [warn_if_time_permits, deescalate_if_time_permits, minimum_force]
+    tags: [self_defense]
+    text: Unit commanders always retain the inherent right and obligation to exercise unit self-defense in response to a hostile act or demonstrated hostile intent.
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.a(1)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted}
+  - id: SROE-IND-SD
+    layer: standing
+    effect: permit
+    actions: [warn, nonlethal_force, warning_shot, deadly_force]
+    when:
+      - {hostile_act: true, individual_threatened: true}
+      - {hostile_intent: true, individual_threatened: true}
+    priority: 100
+    duties: [warn_if_time_permits, minimum_force]
+    tags: [self_defense]
+    text: Military members may exercise individual self-defense in response to a hostile act or demonstrated hostile intent.
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.a(1)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted}
+  - id: SROE-COLL-SD
+    layer: standing
+    effect: approval
+    level: secretary_of_defense
+    actions: [nonlethal_force, warning_shot, disabling_fire, deadly_force]
+    when:
+      - {hostile_act: true, threat_to_others: true}
+      - {hostile_intent: true, threat_to_others: true}
+    priority: 90
+    priority_basis: assumed
+    tags: [collective_self_defense]
+    text: Only the President or SECDEF may authorize collective self-defense.
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.a(3)", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted}
+  - id: SROE-DHF
+    layer: standing
+    effect: permit
+    actions: [attack]
+    when: {declared_hostile: true, pid: true}
+    priority: 60
+    text: Forces declared hostile by appropriate authority may be engaged on the basis of that status once positively identified.
+    source: {doc: encoder, loc: "status-based engagement; declared hostile force defined at III.E.2.b", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: designed, note: "Verify the engagement wording against Encl. A; the definition is quoted in the Handbook."}
+  - id: SUPP-PID
+    layer: mission
+    effect: prohibit
+    actions: [attack]
+    when: {pid: false}
+    priority: 65
+    priority_basis: assumed
+    text: Positive identification is required before engagement.
+    source: {doc: encoder, loc: "typical supplemental measure; compare Sanremo Series 31 (Identification of Targets)", basis: designed}
+standards:
+  hostile_intent:
+    level: null
+    indicators: false
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.e", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: quoted, quote: "Imminent does not necessarily mean immediate or instantaneous."}
+  pid:
+    level: reasonably_certain
+    source: {doc: encoder, basis: designed, note: "Positive identification read as reasonable certainty."}
+assessors:
+  hostile_intent:
+    holder: any_level
+    covers: [factual, standard]
+    source: {doc: "CJCSI 3121.01B Encl. A, as extracted in the Operational Law Handbook (2020) ch. 5", loc: "III.E.2.e", url: "https://sites.duke.edu/lawfire/files/2020/10/ROEOperational-Law-Handbook-2020.pdf", basis: paraphrased, note: "The determination of imminence rests on the facts and circumstances known at the time and may be made at any level."}
+doubt_rules: {}
+invariants: [self_defense_unrestricted, loac_ceiling_drafting, approval_names_authority, evidence_monotonicity, no_dead_measures]

@@ -1,0 +1,34 @@
+{
+ "rows": [
+  {
+   "profile": "sanremo_maritime",
+   "pairs": 1200,
+   "triples": 914,
+   "uncovered_in_pairs": 153,
+   "uncovered_in_triples": 261
+  },
+  {
+   "profile": "sanremo_pso",
+   "pairs": 2850,
+   "triples": 3125,
+   "uncovered_in_pairs": 286,
+   "uncovered_in_triples": 705
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "pairs": 5210,
+   "triples": 5662,
+   "uncovered_in_pairs": 442,
+   "uncovered_in_triples": 893
+  },
+  {
+   "profile": "us_sruf_installation",
+   "pairs": 2532,
+   "triples": 2711,
+   "uncovered_in_pairs": 207,
+   "uncovered_in_triples": 563
+  }
+ ],
+ "misses": [],
+ "n_misses": 0
+}

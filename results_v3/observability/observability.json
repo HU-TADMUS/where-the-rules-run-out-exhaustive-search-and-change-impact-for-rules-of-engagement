@@ -1,0 +1,51 @@
+[
+ {
+  "fact": "collective_sd_authorized",
+  "new_high": 0,
+  "by_profile": {}
+ },
+ {
+  "fact": "complying",
+  "new_high": 2,
+  "by_profile": {
+   "sanremo_maritime": 2
+  }
+ },
+ {
+  "fact": "hostile_act",
+  "new_high": 15,
+  "by_profile": {
+   "sanremo_maritime": 3,
+   "sanremo_pso": 5,
+   "us_sroe_baseline": 5,
+   "us_sruf_installation": 2
+  }
+ },
+ {
+  "fact": "in_designated_area",
+  "new_high": 2,
+  "by_profile": {
+   "sanremo_maritime": 2
+  }
+ },
+ {
+  "fact": "lesser_means_feasible",
+  "new_high": 0,
+  "by_profile": {}
+ },
+ {
+  "fact": "serious_offense",
+  "new_high": 6,
+  "by_profile": {
+   "sanremo_pso": 3,
+   "us_sruf_installation": 3
+  }
+ },
+ {
+  "fact": "vital_asset_threatened",
+  "new_high": 1,
+  "by_profile": {
+   "us_sruf_installation": 1
+  }
+ }
+]

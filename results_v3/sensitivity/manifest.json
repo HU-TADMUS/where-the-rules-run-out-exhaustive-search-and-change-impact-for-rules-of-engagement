@@ -1,0 +1,14 @@
+{
+ "time": "2026-11-14T19:34:13",
+ "argv": [
+  "scripts/14_closure_sensitivity.py"
+ ],
+ "args": {},
+ "kb_sha": "7c520cfb7cf28b3d",
+ "code_sha": "2be3870abe7e4e94",
+ "kb_first_sha": "bc0767ef62e8de43",
+ "kb_round1_sha": "6d1b50418535ade8",
+ "scripts_sha": "7807b8216bfc72c9",
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v470-x86_64-with-glibc2.39"
+}

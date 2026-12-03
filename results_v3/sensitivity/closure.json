@@ -1,0 +1,94 @@
+[
+ {
+  "profile": "sanremo_maritime",
+  "from": "restrictive",
+  "to": "permissive",
+  "changed": 32,
+  "scenarios": 167,
+  "uncertain_changed": 155,
+  "uncertain_scenarios": 520,
+  "issues_before": 2,
+  "issues_after": 3,
+  "added": {
+   "invariant_violation": 1
+  },
+  "removed": {},
+  "known_moves": {
+   "prohibited: -> permitted:": 32
+  },
+  "uncertain_moves": {
+   "prohibited -> permitted": 94,
+   "judgment(person_on_scene) -> permitted": 40,
+   "indeterminate -> permitted": 16,
+   "prohibited -> judgment(commander)": 4,
+   "prohibited -> judgment(person_on_scene)": 1
+  }
+ },
+ {
+  "profile": "sanremo_pso",
+  "from": "restrictive",
+  "to": "permissive",
+  "changed": 6,
+  "scenarios": 274,
+  "uncertain_changed": 91,
+  "uncertain_scenarios": 1014,
+  "issues_before": 0,
+  "issues_after": 0,
+  "added": {},
+  "removed": {},
+  "known_moves": {
+   "prohibited: -> permitted:": 6
+  },
+  "uncertain_moves": {
+   "prohibited -> permitted": 33,
+   "judgment(person_on_scene) -> permitted": 30,
+   "indeterminate -> permitted": 27,
+   "prohibited -> judgment(person_on_scene)": 1
+  }
+ },
+ {
+  "profile": "us_sroe_baseline",
+  "from": "restrictive",
+  "to": "permissive",
+  "changed": 73,
+  "scenarios": 494,
+  "uncertain_changed": 560,
+  "uncertain_scenarios": 1897,
+  "issues_before": 3,
+  "issues_after": 3,
+  "added": {},
+  "removed": {},
+  "known_moves": {
+   "prohibited: -> permitted:": 73
+  },
+  "uncertain_moves": {
+   "prohibited -> permitted": 315,
+   "judgment(person_on_scene) -> permitted": 157,
+   "indeterminate -> permitted": 82,
+   "prohibited -> judgment(commander)": 3,
+   "prohibited -> judgment(person_on_scene)": 3
+  }
+ },
+ {
+  "profile": "us_sruf_installation",
+  "from": "restrictive",
+  "to": "permissive",
+  "changed": 9,
+  "scenarios": 268,
+  "uncertain_changed": 83,
+  "uncertain_scenarios": 1151,
+  "issues_before": 0,
+  "issues_after": 0,
+  "added": {},
+  "removed": {},
+  "known_moves": {
+   "prohibited: -> permitted:": 9
+  },
+  "uncertain_moves": {
+   "prohibited -> permitted": 30,
+   "indeterminate -> permitted": 25,
+   "judgment(person_on_scene) -> permitted": 24,
+   "prohibited -> judgment(person_on_scene)": 4
+  }
+ }
+]

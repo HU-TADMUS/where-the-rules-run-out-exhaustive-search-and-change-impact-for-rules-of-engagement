@@ -1,0 +1,724 @@
+{
+ "profile": "sanremo_pso",
+ "loac": "ihl_api",
+ "seconds": 0.007,
+ "severity": {
+  "info": 12
+ },
+ "summary": {},
+ "summary_all": {
+  "normative_gap": {
+   "issues": 3,
+   "scenarios": 6
+  },
+  "epistemic_gap": {
+   "issues": 8,
+   "scenarios": 11
+  },
+  "invariant_violation": {
+   "issues": 1,
+   "scenarios": 1
+  }
+ },
+ "issues": [
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_pso",
+   "request": "nonlethal_force@person",
+   "key": "normative_gap|nonlethal_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to nonlethal_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "nonlethal_force@person",
+   "key": "epistemic_gap|nonlethal_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For nonlethal_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-11B",
+    "SR-SELF-DEFENCE"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-SELF-DEFENCE",
+       "SR-11B"
+      ],
+      "applicable": [
+       "SR-SELF-DEFENCE",
+       "SR-11B"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "nonlethal_force@person",
+   "key": "epistemic_gap|nonlethal_force@person|serious_offense:factual",
+   "severity": "info",
+   "summary": "For nonlethal_force@person the verdict turns on serious_offense, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-25J"
+   ],
+   "preds": [
+    "serious_offense"
+   ],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "serious_offense": null,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-25J"
+      ],
+      "applicable": [
+       "SR-25J"
+      ],
+      "duties": [
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "warning_shot@person",
+   "key": "epistemic_gap|warning_shot@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For warning_shot@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-23A",
+    "SR-SELF-DEFENCE"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-SELF-DEFENCE"
+      ],
+      "applicable": [
+       "SR-SELF-DEFENCE",
+       "SR-23A"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": [
+       "SR-23A"
+      ]
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [
+       "SR-23A"
+      ],
+      "applicable": [
+       "SR-23A"
+      ],
+      "duties": [],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "warning_shot@vehicle",
+   "key": "epistemic_gap|warning_shot@vehicle|hostile_act:factual",
+   "severity": "info",
+   "summary": "For warning_shot@vehicle the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-23A",
+    "SR-SELF-DEFENCE"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-SELF-DEFENCE"
+      ],
+      "applicable": [
+       "SR-SELF-DEFENCE",
+       "SR-23A"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": [
+       "SR-23A"
+      ]
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [
+       "SR-23A"
+      ],
+      "applicable": [
+       "SR-23A"
+      ],
+      "duties": [],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "disabling_fire@vehicle",
+   "key": "epistemic_gap|disabling_fire@vehicle|hostile_act:factual",
+   "severity": "info",
+   "summary": "For disabling_fire@vehicle the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-24A",
+    "SR-SELF-DEFENCE"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-SELF-DEFENCE"
+      ],
+      "applicable": [
+       "SR-SELF-DEFENCE",
+       "SR-24A"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": [
+       "SR-24A"
+      ]
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [
+       "SR-24A"
+      ],
+      "applicable": [
+       "SR-24A"
+      ],
+      "duties": [],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_pso",
+   "request": "deadly_force@person",
+   "key": "normative_gap|deadly_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to deadly_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "invariant_violation",
+   "profile": "sanremo_pso",
+   "request": "deadly_force@person",
+   "key": "invariant_violation|deadly_force@person|loac_ceiling_drafting|SR-25J",
+   "severity": "info",
+   "summary": "SR-25J would allow deadly_force@person, but the LOAC layer prohibits it (IHL-HDC).",
+   "measures": [
+    "SR-25J",
+    "IHL-HDC"
+   ],
+   "preds": [],
+   "witness": {
+    "hors_de_combat": true,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "serious_offense": true,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hors_de_combat": true,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "serious_offense": true,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "invariant": "loac_ceiling_drafting",
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [
+      "IHL-HDC"
+     ],
+     "applicable": [
+      "IHL-HDC",
+      "SR-25J"
+     ],
+     "duties": [],
+     "via": "loac",
+     "assumed_priority": false,
+     "overridden": [
+      "SR-25J"
+     ]
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "deadly_force@person",
+   "key": "epistemic_gap|deadly_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For deadly_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-12-PROTECT"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hors_de_combat": false,
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-12-PROTECT"
+      ],
+      "applicable": [
+       "SR-12-PROTECT"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "deadly_force@person",
+   "key": "epistemic_gap|deadly_force@person|serious_offense:factual",
+   "severity": "info",
+   "summary": "For deadly_force@person the verdict turns on serious_offense, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-25J"
+   ],
+   "preds": [
+    "serious_offense"
+   ],
+   "witness": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "individual_threatened": false,
+    "serious_offense": null,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hors_de_combat": false,
+    "hostile_act": false,
+    "hostile_intent": false,
+    "individual_threatened": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-25J"
+      ],
+      "applicable": [
+       "SR-25J"
+      ],
+      "duties": [
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "normative_gap",
+   "profile": "sanremo_pso",
+   "request": "detain@person",
+   "key": "normative_gap|detain@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to detain@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "serious_offense": false
+   },
+   "witness_truth": {
+    "serious_offense": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "sanremo_pso",
+   "request": "detain@person",
+   "key": "epistemic_gap|detain@person|serious_offense:factual",
+   "severity": "info",
+   "summary": "For detain@person the verdict turns on serious_offense, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SR-25J"
+   ],
+   "preds": [
+    "serious_offense"
+   ],
+   "witness": {
+    "serious_offense": null
+   },
+   "witness_truth": {
+    "serious_offense": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SR-25J"
+      ],
+      "applicable": [
+       "SR-25J"
+      ],
+      "duties": [
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  }
+ ]
+}

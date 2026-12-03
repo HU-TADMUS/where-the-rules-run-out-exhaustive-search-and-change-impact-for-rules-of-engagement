@@ -1,0 +1,388 @@
+{
+ "id": "sanremo_pso",
+ "title": "Peace support operation (Sanremo Handbook measures)",
+ "description": "Self-defence with unit self-defence narrowed to non-deadly force (11 B) and individual self-defence unlimited, protection of designated persons, no warning shots (23 A) or disabling fire (24 A), detention of serious offenders (25 J) and protection of Force property (40 C), under the Handbook's restrictive approach.",
+ "loac": "ihl_api",
+ "closure": "restrictive",
+ "conflict_policy": "none",
+ "source": {
+  "closure": {
+   "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+   "loc": "para. 19",
+   "url": "https://iihl.org/?p=16738",
+   "basis": "quoted",
+   "quote": "This Handbook adopts a 'restrictive' approach to authorisation."
+  }
+ },
+ "requests": [
+  [
+   "warn",
+   "person"
+  ],
+  [
+   "warn",
+   "vehicle"
+  ],
+  [
+   "nonlethal_force",
+   "person"
+  ],
+  [
+   "warning_shot",
+   "person"
+  ],
+  [
+   "warning_shot",
+   "vehicle"
+  ],
+  [
+   "disabling_fire",
+   "vehicle"
+  ],
+  [
+   "deadly_force",
+   "person"
+  ],
+  [
+   "detain",
+   "person"
+  ]
+ ],
+ "measures": [
+  {
+   "id": "SR-SELF-DEFENCE",
+   "layer": "standing",
+   "effect": "permit",
+   "actions": [
+    "warn",
+    "nonlethal_force",
+    "warning_shot",
+    "disabling_fire"
+   ],
+   "when": [
+    {
+     "hostile_act": true,
+     "threat_to_force": true
+    },
+    {
+     "hostile_intent": true,
+     "threat_to_force": true
+    }
+   ],
+   "priority": 100,
+   "duties": [
+    "warn_if_time_permits",
+    "minimum_force"
+   ],
+   "tags": [
+    "self_defense"
+   ],
+   "text": "Subject to any limitations promulgated in ROE (Series 10 or 11), all necessary and proportional means and actions may be used in self-defence. With 11 B selected, unit self-defence is limited to non-deadly force.",
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "para. 10; Annex B, measure 11 B",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "note": "Selecting 11 B instead of 11 A narrows the self-defence authority; mission measures outside Series 10 to 19 do not limit self-defence (para. 12)."
+   }
+  },
+  {
+   "id": "SR-11B",
+   "layer": "mission",
+   "effect": "permit",
+   "actions": [
+    "warn",
+    "nonlethal_force"
+   ],
+   "when": [
+    {
+     "hostile_act": true,
+     "threat_to_force": true
+    },
+    {
+     "hostile_intent": true,
+     "threat_to_force": true
+    }
+   ],
+   "priority": 100,
+   "tags": [
+    "self_defense"
+   ],
+   "text": "Use of non-deadly force in unit self-defence is permitted.",
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex B, measure 11 B",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "quoted"
+   }
+  },
+  {
+   "id": "SR-IND-SD",
+   "layer": "standing",
+   "effect": "permit",
+   "actions": [
+    "warn",
+    "nonlethal_force",
+    "deadly_force"
+   ],
+   "when": [
+    {
+     "hostile_act": true,
+     "individual_threatened": true
+    },
+    {
+     "hostile_intent": true,
+     "individual_threatened": true
+    }
+   ],
+   "priority": 100,
+   "duties": [
+    "warn_if_time_permits",
+    "minimum_force"
+   ],
+   "tags": [
+    "self_defense"
+   ],
+   "text": "Individual self-defence, including deadly force, is not limited by the selection of 11 B.",
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "para. 19; Annex B, para. 2; Series 10 and 11",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "note": "Self-defence is limited only by a rule in Groups 10 to 19; Series 10 governs individual self-defence and is not selected here, so 11 B leaves individual self-defence unlimited. Some nations permit ROE to limit individual self-defence (paras. 8 and 13(a))."
+   }
+  },
+  {
+   "id": "SR-12-PROTECT",
+   "layer": "mission",
+   "effect": "permit",
+   "actions": [
+    "warn",
+    "nonlethal_force",
+    "deadly_force"
+   ],
+   "when": [
+    {
+     "hostile_act": true,
+     "threat_to_others": true
+    },
+    {
+     "hostile_intent": true,
+     "threat_to_others": true
+    }
+   ],
+   "priority": 60,
+   "duties": [
+    "warn_if_time_permits",
+    "minimum_force"
+   ],
+   "text": "Use of force, up to and including deadly force, for the protection of designated persons is permitted.",
+   "source": {
+    "doc": "encoder",
+    "loc": "modeled on Series 12 (Use of Force for the Protection of Others)",
+    "basis": "designed"
+   }
+  },
+  {
+   "id": "SR-23A",
+   "layer": "mission",
+   "effect": "prohibit",
+   "actions": [
+    "warning_shot"
+   ],
+   "priority": 60,
+   "text": "Firing of warning shots is prohibited.",
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex B, measure 23 A",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "quoted"
+   }
+  },
+  {
+   "id": "SR-24A",
+   "layer": "mission",
+   "effect": "prohibit",
+   "actions": [
+    "disabling_fire"
+   ],
+   "priority": 60,
+   "text": "Use of disabling fire is prohibited.",
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex B, measure 24 A",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "quoted"
+   }
+  },
+  {
+   "id": "SR-25J",
+   "layer": "mission",
+   "effect": "permit",
+   "actions": [
+    "detain",
+    "nonlethal_force",
+    "deadly_force"
+   ],
+   "when": {
+    "serious_offense": true
+   },
+   "priority": 60,
+   "duties": [
+    "minimum_force"
+   ],
+   "text": "Use of force, up to and including deadly force, to detain (SPECIFY persons) in (SPECIFY circumstances), is permitted. Specified as persons for whom there is probable cause of a serious offense involving a threat of death or serious bodily harm.",
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex B, measure 25 J",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "quoted",
+    "note": "The specification of persons and circumstances is designed."
+   }
+  },
+  {
+   "id": "SR-40C",
+   "layer": "mission",
+   "effect": "permit",
+   "actions": [
+    "nonlethal_force",
+    "deadly_force"
+   ],
+   "when": [
+    {
+     "hostile_act": true,
+     "threat_to_property": true
+    },
+    {
+     "hostile_intent": true,
+     "threat_to_property": true
+    }
+   ],
+   "priority": 60,
+   "duties": [
+    "minimum_force"
+   ],
+   "text": "Use of force, up to and including deadly force, to protect property belonging to the Force is permitted.",
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex B, measure 40 C",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "quoted"
+   }
+  },
+  {
+   "id": "SR-60-WARN",
+   "layer": "mission",
+   "effect": "permit",
+   "actions": [
+    "warn"
+   ],
+   "priority": 50,
+   "text": "Warnings, including verbal and visual warnings, are permitted.",
+   "source": {
+    "doc": "encoder",
+    "loc": "modeled on Series 60 (Warnings)",
+    "basis": "designed"
+   }
+  }
+ ],
+ "standards": {
+  "hostile_intent": {
+   "level": null,
+   "indicators": true,
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex A, Appendix 4, para. 4.1(a)",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "quoted",
+    "quote": "Hostile intent is the threat of the imminent use of force."
+   }
+  }
+ },
+ "assessors": {
+  "hostile_intent": {
+   "holder": "person_on_scene",
+   "covers": [
+    "standard"
+   ],
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex A, Appendix 4, paras. 4.1 and 4.2",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "note": "Demonstrated hostile intent exists when there is a reasonable belief that an attack or use of force is imminent, based on an assessment of all the facts and circumstances known at the time; the Handbook names no holder and says forces will use their best judgment. The judgment covers evidence short of conclusive, not the absence of any evidence (see the doubt rule)."
+   }
+  },
+  "threat_to_force": {
+   "holder": "person_on_scene",
+   "covers": [
+    "factual"
+   ],
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "note": "Against whom a hostile act or intent is directed is part of the same assessment of all the facts and circumstances known at the time."
+   }
+  },
+  "threat_to_others": {
+   "holder": "person_on_scene",
+   "covers": [
+    "factual"
+   ],
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "note": "Against whom a hostile act or intent is directed is part of the same assessment of all the facts and circumstances known at the time."
+   }
+  },
+  "threat_to_property": {
+   "holder": "person_on_scene",
+   "covers": [
+    "factual"
+   ],
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "note": "Against whom a hostile act or intent is directed is part of the same assessment of all the facts and circumstances known at the time."
+   }
+  },
+  "individual_threatened": {
+   "holder": "person_on_scene",
+   "covers": [
+    "factual"
+   ],
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "note": "Against whom a hostile act or intent is directed is part of the same assessment of all the facts and circumstances known at the time."
+   }
+  }
+ },
+ "doubt_rules": {
+  "hostile_intent": {
+   "resolve_to": false,
+   "covers": [
+    "factual"
+   ],
+   "source": {
+    "doc": "Sanremo Handbook on Rules of Engagement (2009)",
+    "loc": "Annex A, Appendix 4, para. 4.1",
+    "url": "https://iihl.org/?p=16738",
+    "basis": "paraphrased",
+    "quote": "demonstrated hostile intent",
+    "note": "When nothing is known about intent, none has been demonstrated."
+   }
+  }
+ },
+ "invariants": [
+  "self_defense_limited_only_by_tag",
+  "loac_ceiling_drafting",
+  "approval_names_authority",
+  "evidence_monotonicity",
+  "no_dead_measures"
+ ]
+}

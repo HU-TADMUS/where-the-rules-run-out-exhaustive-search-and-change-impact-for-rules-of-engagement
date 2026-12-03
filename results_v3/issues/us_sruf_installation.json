@@ -1,0 +1,520 @@
+{
+ "profile": "us_sruf_installation",
+ "loac": "none",
+ "seconds": 0.006,
+ "severity": {
+  "info": 9
+ },
+ "summary": {},
+ "summary_all": {
+  "normative_gap": {
+   "issues": 3,
+   "scenarios": 9
+  },
+  "epistemic_gap": {
+   "issues": 6,
+   "scenarios": 15
+  }
+ },
+ "issues": [
+  {
+   "type": "normative_gap",
+   "profile": "us_sruf_installation",
+   "request": "nonlethal_force@person",
+   "key": "normative_gap|nonlethal_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to nonlethal_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sruf_installation",
+   "request": "nonlethal_force@person",
+   "key": "epistemic_gap|nonlethal_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For nonlethal_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SRUF-SD"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "serious_offense": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SRUF-SD"
+      ],
+      "applicable": [
+       "SRUF-SD"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force",
+       "lesser_means_first"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sruf_installation",
+   "request": "nonlethal_force@person",
+   "key": "epistemic_gap|nonlethal_force@person|serious_offense:factual",
+   "severity": "info",
+   "summary": "For nonlethal_force@person the verdict turns on serious_offense, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SRUF-SERIOUS"
+   ],
+   "preds": [
+    "serious_offense"
+   ],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "serious_offense": null,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SRUF-SERIOUS"
+      ],
+      "applicable": [
+       "SRUF-SERIOUS"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sruf_installation",
+   "request": "deadly_force@person",
+   "key": "normative_gap|deadly_force@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to deadly_force@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "lesser_means_feasible": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false,
+    "vital_asset_threatened": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "lesser_means_feasible": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false,
+    "vital_asset_threatened": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sruf_installation",
+   "request": "deadly_force@person",
+   "key": "epistemic_gap|deadly_force@person|hostile_act:factual",
+   "severity": "info",
+   "summary": "For deadly_force@person the verdict turns on hostile_act, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SRUF-SD"
+   ],
+   "preds": [
+    "hostile_act"
+   ],
+   "witness": {
+    "hostile_act": null,
+    "hostile_intent": "none",
+    "lesser_means_feasible": false,
+    "serious_offense": false,
+    "threat_to_force": null,
+    "threat_to_others": null,
+    "threat_to_property": null,
+    "vital_asset_threatened": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "lesser_means_feasible": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false,
+    "vital_asset_threatened": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SRUF-SD"
+      ],
+      "applicable": [
+       "SRUF-SD"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force",
+       "lesser_means_first"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sruf_installation",
+   "request": "deadly_force@person",
+   "key": "epistemic_gap|deadly_force@person|serious_offense:factual",
+   "severity": "info",
+   "summary": "For deadly_force@person the verdict turns on serious_offense, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SRUF-SERIOUS"
+   ],
+   "preds": [
+    "serious_offense"
+   ],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "lesser_means_feasible": false,
+    "serious_offense": null,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false,
+    "vital_asset_threatened": false
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "lesser_means_feasible": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false,
+    "vital_asset_threatened": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SRUF-SERIOUS"
+      ],
+      "applicable": [
+       "SRUF-SERIOUS"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sruf_installation",
+   "request": "deadly_force@person",
+   "key": "epistemic_gap|deadly_force@person|vital_asset_threatened:factual",
+   "severity": "info",
+   "summary": "For deadly_force@person the verdict turns on vital_asset_threatened, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SRUF-VITAL"
+   ],
+   "preds": [
+    "vital_asset_threatened"
+   ],
+   "witness": {
+    "hostile_act": false,
+    "hostile_intent": "none",
+    "lesser_means_feasible": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false,
+    "vital_asset_threatened": null
+   },
+   "witness_truth": {
+    "hostile_act": false,
+    "hostile_intent": false,
+    "lesser_means_feasible": false,
+    "serious_offense": false,
+    "threat_to_force": false,
+    "threat_to_others": false,
+    "threat_to_property": false,
+    "vital_asset_threatened": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SRUF-VITAL"
+      ],
+      "applicable": [
+       "SRUF-VITAL"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 4
+  },
+  {
+   "type": "normative_gap",
+   "profile": "us_sruf_installation",
+   "request": "detain@person",
+   "key": "normative_gap|detain@person|closure:prohibited",
+   "severity": "info",
+   "summary": "No measure applies to detain@person; the restrictive closure rule gives prohibited.",
+   "measures": [],
+   "preds": [],
+   "witness": {
+    "serious_offense": false
+   },
+   "witness_truth": {
+    "serious_offense": false
+   },
+   "detail": {
+    "outcome": {
+     "status": "prohibited",
+     "param": "",
+     "decisive": [],
+     "applicable": [],
+     "duties": [],
+     "via": "closure",
+     "assumed_priority": false,
+     "overridden": []
+    }
+   },
+   "count": 1
+  },
+  {
+   "type": "epistemic_gap",
+   "profile": "us_sruf_installation",
+   "request": "detain@person",
+   "key": "epistemic_gap|detain@person|serious_offense:factual",
+   "severity": "info",
+   "summary": "For detain@person the verdict turns on serious_offense, an observable fact that must be established (factual unknown); no doubt rule or assessor covers it.",
+   "measures": [
+    "SRUF-SERIOUS"
+   ],
+   "preds": [
+    "serious_offense"
+   ],
+   "witness": {
+    "serious_offense": null
+   },
+   "witness_truth": {
+    "serious_offense": false
+   },
+   "detail": {
+    "source": "factual",
+    "observability": "observable",
+    "branches": {
+     "if_true": {
+      "status": "permitted",
+      "param": "",
+      "decisive": [
+       "SRUF-SERIOUS"
+      ],
+      "applicable": [
+       "SRUF-SERIOUS"
+      ],
+      "duties": [
+       "warn_if_time_permits",
+       "minimum_force"
+      ],
+      "via": "measures",
+      "assumed_priority": false,
+      "overridden": []
+     },
+     "if_false": {
+      "status": "prohibited",
+      "param": "",
+      "decisive": [],
+      "applicable": [],
+      "duties": [],
+      "via": "closure",
+      "assumed_priority": false,
+      "overridden": []
+     }
+    }
+   },
+   "count": 1
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "totals": {
+  "all": 5,
+  "designed": 5,
+  "assumed_priority": 0,
+  "closure_dependent": 0,
+  "none_of_these": 0
+ },
+ "issues": [
+  {
+   "profile": "sanremo_maritime",
+   "issue": "brittle_boundary|attack@vessel|pid",
+   "type": "brittle_boundary",
+   "designed": true,
+   "assumed_priority": false,
+   "closure_dependent": false
+  },
+  {
+   "profile": "sanremo_maritime",
+   "issue": "brittle_boundary|attack@property|pid",
+   "type": "brittle_boundary",
+   "designed": true,
+   "assumed_priority": false,
+   "closure_dependent": false
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "brittle_boundary|attack@person|pid",
+   "type": "brittle_boundary",
+   "designed": true,
+   "assumed_priority": false,
+   "closure_dependent": false
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "brittle_boundary|attack@vehicle|pid",
+   "type": "brittle_boundary",
+   "designed": true,
+   "assumed_priority": false,
+   "closure_dependent": false
+  },
+  {
+   "profile": "us_sroe_baseline",
+   "issue": "brittle_boundary|attack@property|pid",
+   "type": "brittle_boundary",
+   "designed": true,
+   "assumed_priority": false,
+   "closure_dependent": false
+  }
+ ]
+}

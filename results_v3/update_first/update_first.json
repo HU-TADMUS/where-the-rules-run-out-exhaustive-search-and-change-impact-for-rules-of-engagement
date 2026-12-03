@@ -1,0 +1,44 @@
+[
+ {
+  "profile": "us_sroe_baseline",
+  "known": [
+   0,
+   433
+  ],
+  "uncertain": [
+   18,
+   1394
+  ],
+  "moves": {
+   "military_objective unknown (factual): judgment(commander) -> prohibited": 18
+  }
+ },
+ {
+  "profile": "sanremo_pso",
+  "known": [
+   0,
+   433
+  ],
+  "uncertain": [
+   12,
+   1615
+  ],
+  "moves": {
+   "military_objective unknown (factual): judgment(commander) -> prohibited": 12
+  }
+ },
+ {
+  "profile": "sanremo_maritime",
+  "known": [
+   0,
+   284
+  ],
+  "uncertain": [
+   4,
+   892
+  ],
+  "moves": {
+   "military_objective unknown (factual): judgment(commander) -> prohibited": 4
+  }
+ }
+]

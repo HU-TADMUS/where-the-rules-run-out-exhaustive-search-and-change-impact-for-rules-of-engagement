@@ -1,0 +1,63 @@
+# Reference set for the update case (scripts/10_update_case.py).
+# Published commentary on the July 2023 change to DoD Law of War Manual 5.4.3.2 (presumption of civilian status in
+# case of doubt). For each claim the file records whether it has a rule-level reading at this vocabulary's resolution.
+# Where it does, the reading describes a property of the encoded layers, which the encoder wrote after reading the
+# commentary, so it cannot test the claim; it shows only that the encoding is consistent with it. Quotations were
+# checked against the commentary pages; the Manual itself is quoted through them.
+id: low_2023_commentary
+versions: {before: loac_2016, before_literal: loac_2016_literal, after: loac_2023, reference_law: ihl_api,
+           reference_law_substantial: ihl_api_substantial}
+claims:
+  - id: C1
+    source: {author: "Brian L. Cox", date: "2023-08-14", venue: "Articles of War (Lieber Institute)",
+             title: "2023 DOD Manual Revision: Practical Concerns Related to the Presumption of Civilian Status, Part I",
+             url: "https://lieber.westpoint.edu/?p=22176"}
+    quotes:
+      - "the Manual update fails to describe a precise standard for overcoming such a presumption"
+      - "no direction is provided regarding what quantum of information is necessary to overcome that presumption"
+    claim: "The 2023 presumption comes with no quantified threshold of information for overcoming it."
+    reading: "The 2023 layer resolves factual doubt about military-objective status by a presumption and sets no threshold on the evidence scale (it states a qualitative standard instead)."
+    check: {type: no_threshold, pred: military_objective}
+
+  - id: C2
+    source: {author: "Robert Lawless", date: "2023-09-08", venue: "Articles of War (Lieber Institute)",
+             title: "2023 DoD Manual Revision: The Civilian Presumption's Durability",
+             url: "https://lieber.westpoint.edu/?p=22718"}
+    quotes:
+      - "I do not take a particular position here on the wisdom or prudence of the Manual's adoption of the civilian presumption."
+      - "its capacity to accommodate the varying epistemic circumstances in which targeting decision-makers act"
+    claim: "The presumption is durable because its force varies with the decision-maker's epistemic circumstances; the author takes no position on its wisdom."
+    reading: "Inconclusive evidence about military-objective status remains for the commander's judgment under the 2023 layer."
+    check: {type: judgment_at_intermediate_evidence, pred: military_objective}
+
+  - id: C3
+    source: {author: "James A. Schoettler, Jr.", date: "2024-09-20", venue: "Articles of War (Lieber Institute)",
+             title: "The July 2023 Revision of the DoD Law of War Manual and Customary International Law",
+             url: "https://lieber.westpoint.edu/?p=29569"}
+    quotes:
+      - "a truly remarkable development"
+    claim: "The revision's treatment of the guidance, including the presumption, as customary international law is a remarkable development."
+    reading: null
+    scope_note: "A claim about the legal status of the rule (customary international law), which the vocabulary does not represent."
+    check: {type: out_of_scope}
+
+  - id: C4
+    source: {author: "Loren Voss", date: "2023-09-29", venue: "Lawfare",
+             title: "The Limited Impact of Changes to the Defense Department's Law of War Manual",
+             url: "https://www.lawfaremedia.org/article/the-limited-impact-of-changes-to-the-defense-department-s-law-of-war-manual"}
+    quotes:
+      - "This is generally the status quo, and for the militaries in which it is not, this presumption change would change nothing."
+    claim: "The updates make significant changes to the Department's interpretation of the law, but the presumption change has limited impact in practice."
+    reading: "No verdict moves between the 2016 and 2023 layers. The layers encode the same rule at this resolution, so this holds by construction."
+    check: {type: no_change}
+
+  - id: C5
+    source: {author: "Michael W. Meier", date: "2023-07-31", venue: "Articles of War (Lieber Institute)",
+             title: "2023 DoD Manual Revision: A Welcome Change to the Presumption of Civilian Status",
+             url: "https://lieber.westpoint.edu/welcome-change-presumption-civilian-status/"}
+    quotes:
+      - "This revision corrects the misstatement of international law that no legal presumption for civilian status exists for persons or objects."
+    claim: "The revision corrects the Manual's earlier statement of international law on the presumption of civilian status."
+    reading: null
+    scope_note: "A claim about the legal character of the rule (a presumption rather than a bar on speculation). The 2016 encoding takes a side in this dispute by applying the speculation bar to every target about which nothing is known."
+    check: {type: out_of_scope}
