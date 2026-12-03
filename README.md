@@ -28,7 +28,7 @@ python scripts/01_extract_kb.py --extractors mistral-small3.2:24b,gemma4:26b --o
 
 Their outputs for the paper are in `results_v3/mutation_llm/` and `results_v3/extraction/`. Every manifest in `results_v3/` records the hashes of the knowledge base (`kb_sha`, 7c520cfb7cf28b3d for the paper), the library (`code_sha`, 2be3870abe7e4e94), the first and intermediate encodings (`kb_first_sha`, `kb_round1_sha`) and the scripts (`scripts_sha`). The Ollama run of the language-model reviewer is recorded in `results_v3/mutation_llm/manifest_ollama_run.json`; its stored reviews were later rescored offline with `--rescore` after a fix to how renamed measures are matched, which is what `manifest.json` there records.
 
-The `Ref` column of `results_v3/corrections/corrections.md` and some knowledge-base notes name the item of the structured review that prompted a correction (D and Q items from the first review, B items from the second). The reviews were structured critiques of the encoding against the sources, written with the help of a language model and checked by the author; no practitioner took part.
+The `Ref` column of `results_v3/corrections/corrections.md` and some knowledge-base notes name the item of the structured review that prompted a correction (D and Q items from the first review, B items from the second). The reviews were structured critiques of the encoding against the sources, written with the help of a language model and checked by the authors; no practitioner took part.
 
 ## Layout
 
